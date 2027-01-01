@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<preferences4d xmlns="http://www.4d.com/namespace/reserved/2004/backup">
+  <compiler>
+    <compilation_path>1</compilation_path>
+    <options error_file="true" syntax_file="true"/>
+    <typing>
+      <all_variables_are_typed>true</all_variables_are_typed>
+    </typing>
+  </compiler>
+  <general>
+    <unicode_mode>true</unicode_mode>
+  </general>
+</preferences4d>

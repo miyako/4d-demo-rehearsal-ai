@@ -1,0 +1,119 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Layout title="Northbank Rehearsal">
+  <header class="hero wrap">
+    <div>
+      <p class="kicker">Northbank Music Academy · 4D 21.3 LTS</p>
+      <h1>The week holds, even when a teacher does not.</h1>
+      <p class="lede">
+        A native desktop desk for two houses, published lessons, ensembles, rooms, substitutes, instrument loans, and tuition. Cover is a decision. It is not a silent overwrite.
+      </p>
+      <div class="actions">
+        <a class="btn" href={`${base}/downloads/northbank-brochure.pdf`}>Executive brochure</a>
+        <a class="btn ghost" href="https://github.com/miyako/4d-demo-rehearsal-ai">Source</a>
+      </div>
+    </div>
+    <figure class="frame">
+      <img src={`${base}/images/hero.png`} alt="Generated illustration of a riverside music academy at dusk, not a photograph and not a screenshot." />
+      <figcaption>Generated illustration. Not a screenshot and not a photograph of the academy.</figcaption>
+    </figure>
+  </header>
+
+  <section class="wrap" id="desk">
+    <p class="kicker">Runtime capture</p>
+    <h2>The desk, from the running application</h2>
+    <p>These three images were written by <code>FORM SCREENSHOT</code> in 4D 21.3 LTS after the demonstration data was seeded. They are not static form previews and not generated art.</p>
+    <div class="shots">
+      <figure class="shot">
+        <span class="label">Runtime · Today · 2027-01-19</span>
+        <img src={`${base}/evidence/runtime-today.png`} alt="Runtime screenshot of the Today page with three confirmed lessons and a week count strip." />
+        <figcaption>Today at the academy. Helena’s cover is not applied until leave is reported. The week strip is live counts, not a drawn chart.</figcaption>
+      </figure>
+      <figure class="shot">
+        <span class="label">Runtime · Published fortnight</span>
+        <img src={`${base}/evidence/runtime-term.png`} alt="Runtime screenshot of the published fortnight, including the string ensemble." />
+        <figcaption>Spring 2027 expands around half term. 16 February is closed, so it does not appear here.</figcaption>
+      </figure>
+      <figure class="shot">
+        <span class="label">Runtime · After sick leave</span>
+        <img src={`${base}/evidence/runtime-leave.png`} alt="Runtime screenshot after Helena Voss sick leave, listing affected lessons and free substitutes." />
+        <figcaption>Leave reported for 19–21 January. Ami, Noah, and Leila are affected. Marcus and James are free for some of those slots. Confirmation is still a separate action.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="leave">
+    <p class="kicker">Demonstration</p>
+    <h2>Published week, then Helena is unwell</h2>
+    <ol class="steps">
+      <li>The timetable is already published. Tuesday 19 January has Ami at 16:00 with Helena in RIV-P1, Theo with James in RIV-P2, and Noah at 17:00 with Helena.</li>
+      <li>Report sick leave for Helena Voss, 19–21 January. The same report again does nothing extra.</li>
+      <li>The leave page lists the affected lessons and teachers who are qualified, not on leave, under their weekly cap, and free.</li>
+      <li>Assign Marcus Adeyemi to Ami’s lesson, or issue Noah a single-use make-up credit. A no-show does not create a credit. A second use of the same credit is refused.</li>
+      <li>Print the substitution pack. Printing does not itself change the timetable.</li>
+    </ol>
+    <div class="pair">
+      <figure class="frame">
+        <img src={`${base}/images/studio.png`} alt="Generated illustration of a piano studio, not a screenshot." />
+        <figcaption>Generated studio illustration.</figcaption>
+      </figure>
+      <figure class="frame">
+        <img src={`${base}/images/ensemble.png`} alt="Generated illustration of a string ensemble rehearsal, not a screenshot." />
+        <figcaption>Generated ensemble illustration. The running desk shows the real membership list.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Rules the desk will not relax</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>No double booking</h3>
+        <p>A confirmed, in-progress, or completed lesson occupies the teacher, each pupil, and the room. Room setup minutes count. A rejected write leaves no row.</p>
+      </article>
+      <article class="card">
+        <h3>The week expands around closures</h3>
+        <p>Recurring series skip half term, approved leave, and the house closure. They do not silently land on a closed Monday.</p>
+      </article>
+      <article class="card">
+        <h3>Credit, capacity, loans</h3>
+        <p>Make-up credits follow policy and are single-use. An ensemble does not exceed its seats. A violin in repair, or already on loan, cannot be issued twice.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="papers">
+    <h2>Papers from the application</h2>
+    <p>The three PDFs below were written by the native 4D print path during <code>scripts/verify.sh</code>. The brochure is a separate executive document; its cover is generated art, and its desk images are the runtime captures above.</p>
+    <ul>
+      <li><a href={`${base}/documents/northbank-progress-S-AMI.pdf`}>Progress note — Ami Okonkwo</a></li>
+      <li><a href={`${base}/documents/northbank-tuition-INV-AMI-SPR.pdf`}>Tuition statement — Ami, spring</a></li>
+      <li><a href={`${base}/documents/northbank-substitution-T-HELENA.pdf`}>Substitution pack — Helena Voss</a></li>
+      <li><a href={`${base}/downloads/northbank-brochure.pdf`}>Executive brochure</a></li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="verify">
+    <h2>What was actually run</h2>
+    <table>
+      <thead>
+        <tr><th>Check</th><th>Result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>tool4d compile, 4D 21.3 LTS (100719)</td><td>Success, 0 errors, 347 warnings (undeclared class properties)</td></tr>
+        <tr><td>Acceptance suite, 2027-01-01T14:49:39Z</td><td>15/15 passed in 321 ms, including the sick-leave scenario and a rolled-back failed write</td></tr>
+        <tr><td>Restart</td><td>A session written before quit was still there after a new tool4d process, then removed</td></tr>
+        <tr><td>Live holiday lookup</td><td>Nager.Date mode was <code>live</code> on that run. The timetable does not depend on it.</td></tr>
+      </tbody>
+    </table>
+    <p>Repeat it with <code>./scripts/verify.sh</code> from the repository root. Open <code>Project/Rehearsal.4DProject</code> in 4D 21.3 LTS for the desk. Academy → Guided tutorial walks the same cover path.</p>
+    <p>Honest limits are in <a href="https://github.com/miyako/4d-demo-rehearsal-ai/blob/main/docs/limitations.md">docs/limitations.md</a>. There is no multi-user server. Substitute proposals do not estimate travel between Riverside House and Hill House. The week strip is text, because a picture chart did not render in the headless runtime.</p>
+  </section>
+
+  <footer class="wrap">
+    <p>Northbank Rehearsal. Featured site for a native 4D demonstration. Generated art is labeled as such. Runtime captures are labeled as such.</p>
+  </footer>
+</Layout>

@@ -1,0 +1,4516 @@
+﻿{
+	"success": true,
+	"errors": [
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "conflictsFor",
+				"path": "[class]/ScheduleService/conflictsFor",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 58
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "conflictsFor",
+				"path": "[class]/ScheduleService/conflictsFor",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 60
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "conflictsFor",
+				"path": "[class]/ScheduleService/conflictsFor",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 63
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "conflictsFor",
+				"path": "[class]/ScheduleService/conflictsFor",
+				"file": "[object File]"
+			},
+			"line": 18,
+			"lineInFile": 70
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "confirmSession",
+				"path": "[class]/ScheduleService/confirmSession",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 220
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "confirmSession",
+				"path": "[class]/ScheduleService/confirmSession",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 224
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 246
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 250
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 267
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 32,
+			"lineInFile": 275
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 41,
+			"lineInFile": 284
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandSeries",
+				"path": "[class]/ScheduleService/expandSeries",
+				"file": "[object File]"
+			},
+			"line": 43,
+			"lineInFile": 286
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 41
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 44
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 48
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 13,
+			"lineInFile": 51
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 19,
+			"lineInFile": 57
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 61
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 65
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 67
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "consume",
+				"path": "[class]/MakeupService/consume",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 69
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "",
+				"path": "[class]/DocumentService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 154
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 158
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 168
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 170
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 20,
+			"lineInFile": 173
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 177
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 26,
+			"lineInFile": 179
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 180
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 28,
+			"lineInFile": 181
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 182
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 30,
+			"lineInFile": 183
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 184
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 32,
+			"lineInFile": 185
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 186
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 187
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 35,
+			"lineInFile": 188
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 36,
+			"lineInFile": 189
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 37,
+			"lineInFile": 190
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 39,
+			"lineInFile": 192
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 40,
+			"lineInFile": 193
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 43,
+			"lineInFile": 196
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 58,
+			"lineInFile": 211
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "insertSession",
+				"path": "[class]/ScheduleService/insertSession",
+				"file": "[object File]"
+			},
+			"line": 61,
+			"lineInFile": 214
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 10
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 16
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 21
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 27
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 31
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 33
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "issueForAttendance",
+				"path": "[class]/MakeupService/issueForAttendance",
+				"file": "[object File]"
+			},
+			"line": 30,
+			"lineInFile": 34
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateTuitionStatement",
+				"path": "[class]/DocumentService/generateTuitionStatement",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 48
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateTuitionStatement",
+				"path": "[class]/DocumentService/generateTuitionStatement",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 62
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateTuitionStatement",
+				"path": "[class]/DocumentService/generateTuitionStatement",
+				"file": "[object File]"
+			},
+			"line": 21,
+			"lineInFile": 66
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateTuitionStatement",
+				"path": "[class]/DocumentService/generateTuitionStatement",
+				"file": "[object File]"
+			},
+			"line": 22,
+			"lineInFile": 67
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateSubstitutionPack",
+				"path": "[class]/DocumentService/generateSubstitutionPack",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 90
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateSubstitutionPack",
+				"path": "[class]/DocumentService/generateSubstitutionPack",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 98
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateSubstitutionPack",
+				"path": "[class]/DocumentService/generateSubstitutionPack",
+				"file": "[object File]"
+			},
+			"line": 38,
+			"lineInFile": 125
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateSubstitutionPack",
+				"path": "[class]/DocumentService/generateSubstitutionPack",
+				"file": "[object File]"
+			},
+			"line": 39,
+			"lineInFile": 126
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "_finish",
+				"path": "[class]/DocumentService/_finish",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 145
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "_finish",
+				"path": "[class]/DocumentService/_finish",
+				"file": "[object File]"
+			},
+			"line": 9,
+			"lineInFile": 151
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "_finish",
+				"path": "[class]/DocumentService/_finish",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 157
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "_ledger",
+				"path": "[class]/FinanceService/_ledger",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 190
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "_ledger",
+				"path": "[class]/FinanceService/_ledger",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 198
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "_ledger",
+				"path": "[class]/FinanceService/_ledger",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 203
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "_ledger",
+				"path": "[class]/FinanceService/_ledger",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 205
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 5
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 9
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 15
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 16
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 14,
+			"lineInFile": 18
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 18,
+			"lineInFile": 22
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 21,
+			"lineInFile": 25
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 29
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 33
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 38,
+			"lineInFile": 42
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 49,
+			"lineInFile": 53
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 51,
+			"lineInFile": 55
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "issueInvoice",
+				"path": "[class]/FinanceService/issueInvoice",
+				"file": "[object File]"
+			},
+			"line": 57,
+			"lineInFile": 61
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 67
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 71
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 77
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 13,
+			"lineInFile": 79
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 81
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 83
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 20,
+			"lineInFile": 86
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 89
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 26,
+			"lineInFile": 92
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 95
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 99
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 100
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 39,
+			"lineInFile": 105
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 52,
+			"lineInFile": 118
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 54,
+			"lineInFile": 120
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "recordPayment",
+				"path": "[class]/FinanceService/recordPayment",
+				"file": "[object File]"
+			},
+			"line": 60,
+			"lineInFile": 126
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "correctInvoice",
+				"path": "[class]/FinanceService/correctInvoice",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 134
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "correctInvoice",
+				"path": "[class]/FinanceService/correctInvoice",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 138
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "correctInvoice",
+				"path": "[class]/FinanceService/correctInvoice",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 160
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "correctInvoice",
+				"path": "[class]/FinanceService/correctInvoice",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 165
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "correctInvoice",
+				"path": "[class]/FinanceService/correctInvoice",
+				"file": "[object File]"
+			},
+			"line": 42,
+			"lineInFile": 173
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 3
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 4
+		},
+		{
+			"message": "Undeclared property 'attendance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 5
+		},
+		{
+			"message": "Undeclared property 'makeup' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'enrol' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 7
+		},
+		{
+			"message": "Undeclared property 'loans' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 8
+		},
+		{
+			"message": "Undeclared property 'finance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 9
+		},
+		{
+			"message": "Undeclared property 'external' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 9,
+			"lineInFile": 10
+		},
+		{
+			"message": "Undeclared property 'docs' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 11
+		},
+		{
+			"message": "Undeclared property 'results' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "",
+				"path": "[class]/AcademyTests/",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 12
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testStudentConflict",
+				"path": "[class]/AcademyTests/testStudentConflict",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 105
+		},
+		{
+			"message": "Undeclared property 'results' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "runAll",
+				"path": "[class]/AcademyTests/runAll",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 15
+		},
+		{
+			"message": "Undeclared property 'results' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "runAll",
+				"path": "[class]/AcademyTests/runAll",
+				"file": "[object File]"
+			},
+			"line": 22,
+			"lineInFile": 36
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "runAll",
+				"path": "[class]/AcademyTests/runAll",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 43
+		},
+		{
+			"message": "Undeclared property 'results' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "runAll",
+				"path": "[class]/AcademyTests/runAll",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 43
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testSeedIntegrity",
+				"path": "[class]/AcademyTests/testSeedIntegrity",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 80
+		},
+		{
+			"message": "Undeclared property 'docs' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testPdfs",
+				"path": "[class]/AcademyTests/testPdfs",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 318
+		},
+		{
+			"message": "Undeclared property 'docs' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testPdfs",
+				"path": "[class]/AcademyTests/testPdfs",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 319
+		},
+		{
+			"message": "Undeclared property 'docs' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testPdfs",
+				"path": "[class]/AcademyTests/testPdfs",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 320
+		},
+		{
+			"message": "Undeclared property 'enrol' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testEnsembleCapacity",
+				"path": "[class]/AcademyTests/testEnsembleCapacity",
+				"file": "[object File]"
+			},
+			"line": 14,
+			"lineInFile": 175
+		},
+		{
+			"message": "Undeclared property 'enrol' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testEnsembleCapacity",
+				"path": "[class]/AcademyTests/testEnsembleCapacity",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 176
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "FinanceService",
+				"functionName": "",
+				"path": "[class]/FinanceService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testRoomSetupBuffer",
+				"path": "[class]/AcademyTests/testRoomSetupBuffer",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 118
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testRoomSetupBuffer",
+				"path": "[class]/AcademyTests/testRoomSetupBuffer",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 119
+		},
+		{
+			"message": "Undeclared property 'loans' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testLoanAvailability",
+				"path": "[class]/AcademyTests/testLoanAvailability",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 216
+		},
+		{
+			"message": "Undeclared property 'loans' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testLoanAvailability",
+				"path": "[class]/AcademyTests/testLoanAvailability",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 218
+		},
+		{
+			"message": "Undeclared property 'loans' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testLoanAvailability",
+				"path": "[class]/AcademyTests/testLoanAvailability",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 220
+		},
+		{
+			"message": "Undeclared property 'loans' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testLoanAvailability",
+				"path": "[class]/AcademyTests/testLoanAvailability",
+				"file": "[object File]"
+			},
+			"line": 9,
+			"lineInFile": 221
+		},
+		{
+			"message": "Undeclared property 'finance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testFinanceAudit",
+				"path": "[class]/AcademyTests/testFinanceAudit",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 233
+		},
+		{
+			"message": "Undeclared property 'finance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testFinanceAudit",
+				"path": "[class]/AcademyTests/testFinanceAudit",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 235
+		},
+		{
+			"message": "Undeclared property 'finance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testFinanceAudit",
+				"path": "[class]/AcademyTests/testFinanceAudit",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 237
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testSickLeaveScenario",
+				"path": "[class]/AcademyTests/testSickLeaveScenario",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 257
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testSickLeaveScenario",
+				"path": "[class]/AcademyTests/testSickLeaveScenario",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 289
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testSickLeaveScenario",
+				"path": "[class]/AcademyTests/testSickLeaveScenario",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 290
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testSickLeaveScenario",
+				"path": "[class]/AcademyTests/testSickLeaveScenario",
+				"file": "[object File]"
+			},
+			"line": 35,
+			"lineInFile": 291
+		},
+		{
+			"message": "Undeclared property 'external' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testExternal",
+				"path": "[class]/AcademyTests/testExternal",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 305
+		},
+		{
+			"message": "Undeclared property 'external' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testExternal",
+				"path": "[class]/AcademyTests/testExternal",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 306
+		},
+		{
+			"message": "Undeclared property 'external' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testExternal",
+				"path": "[class]/AcademyTests/testExternal",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 307
+		},
+		{
+			"message": "Undeclared property 'external' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testExternal",
+				"path": "[class]/AcademyTests/testExternal",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 311
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 8
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 12
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 9,
+			"lineInFile": 14
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 22,
+			"lineInFile": 27
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 36
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 32,
+			"lineInFile": 37
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 38
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 38,
+			"lineInFile": 43
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "reportSickLeave",
+				"path": "[class]/LeaveService/reportSickLeave",
+				"file": "[object File]"
+			},
+			"line": 40,
+			"lineInFile": 45
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 234
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 235
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 239
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 244
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 244
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 16,
+			"lineInFile": 249
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 16,
+			"lineInFile": 249
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 260
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 262
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_reschedule",
+				"path": "[class]/LeaveService/_reschedule",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 264
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "",
+				"path": "[class]/LeaveService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "",
+				"path": "[class]/LeaveService/",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 3
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 193
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 194
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 198
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 199
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 215
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 217
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_assignSubstitute",
+				"path": "[class]/LeaveService/_assignSubstitute",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 219
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "",
+				"path": "[class]/ScheduleService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForLeave",
+				"path": "[class]/LeaveService/proposeForLeave",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 55
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForLeave",
+				"path": "[class]/LeaveService/proposeForLeave",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 63
+		},
+		{
+			"message": "Undeclared property 'vm' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "applyStep",
+				"path": "[class]/TutorialController/applyStep",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 39
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "PreferencesManager",
+				"functionName": "academyDate",
+				"path": "[class]/PreferencesManager/academyDate",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 69
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 71
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 73
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 80
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 93
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 26,
+			"lineInFile": 94
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 35,
+			"lineInFile": 103
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 39,
+			"lineInFile": 107
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 57,
+			"lineInFile": 125
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "proposeForSession",
+				"path": "[class]/LeaveService/proposeForSession",
+				"file": "[object File]"
+			},
+			"line": 72,
+			"lineInFile": 146
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "_snapshot",
+				"path": "[class]/ExternalService/_snapshot",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 214
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "parseNagerHolidays",
+				"path": "[class]/ExternalService/parseNagerHolidays",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 29
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "",
+				"path": "[class]/DemoDataSeeder/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "PreferencesManager",
+				"functionName": "applyColorScheme",
+				"path": "[class]/PreferencesManager/applyColorScheme",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 53
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "fetchLive",
+				"path": "[class]/ExternalService/fetchLive",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 84
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "geocodeLocation",
+				"path": "[class]/ExternalService/geocodeLocation",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 166
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "geocodeLocation",
+				"path": "[class]/ExternalService/geocodeLocation",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 180
+		},
+		{
+			"message": "Undeclared property 'results' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "_run",
+				"path": "[class]/AcademyTests/_run",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 57
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "bind",
+				"path": "[class]/WorkbenchViewModel/bind",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 11
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "PreferencesManager",
+				"functionName": "",
+				"path": "[class]/PreferencesManager/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "studentRows",
+				"path": "[class]/WorkbenchViewModel/studentRows",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 81
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "parseNominatim",
+				"path": "[class]/ExternalService/parseNominatim",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 63
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "courtyardForecast",
+				"path": "[class]/ExternalService/courtyardForecast",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 188
+		},
+		{
+			"message": "Undeclared property 'prefsMgr' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "academyDate",
+				"path": "[class]/WorkbenchViewModel/academyDate",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "takePayment",
+				"path": "[class]/WorkbenchViewModel/takePayment",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 227
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "markAttendance",
+				"path": "[class]/WorkbenchViewModel/markAttendance",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 211
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "markAttendance",
+				"path": "[class]/WorkbenchViewModel/markAttendance",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 215
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "",
+				"path": "[class]/LoanService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "resolveSelected",
+				"path": "[class]/WorkbenchViewModel/resolveSelected",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 174
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "resolveSelected",
+				"path": "[class]/WorkbenchViewModel/resolveSelected",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 180
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "sessionRow",
+				"path": "[class]/WorkbenchViewModel/sessionRow",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 71
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "sessionRow",
+				"path": "[class]/WorkbenchViewModel/sessionRow",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 74
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "SearchService",
+				"functionName": "search",
+				"path": "[class]/SearchService/search",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 14
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "SearchService",
+				"functionName": "search",
+				"path": "[class]/SearchService/search",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 19
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "SearchService",
+				"functionName": "search",
+				"path": "[class]/SearchService/search",
+				"file": "[object File]"
+			},
+			"line": 20,
+			"lineInFile": 24
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "SearchService",
+				"functionName": "",
+				"path": "[class]/SearchService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "",
+				"path": "[class]/WorkbenchViewModel/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'prefsMgr' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "",
+				"path": "[class]/WorkbenchViewModel/",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 3
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "attendanceRows",
+				"path": "[class]/WorkbenchViewModel/attendanceRows",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 127
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "teacherRows",
+				"path": "[class]/WorkbenchViewModel/teacherRows",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 100
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "weekMinutes",
+				"path": "[class]/ScheduleService/weekMinutes",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 40
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "weekMinutes",
+				"path": "[class]/ScheduleService/weekMinutes",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 41
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "weekMinutes",
+				"path": "[class]/ScheduleService/weekMinutes",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 46
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "weekSummary",
+				"path": "[class]/WorkbenchViewModel/weekSummary",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 28
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "weekSummary",
+				"path": "[class]/WorkbenchViewModel/weekSummary",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 33
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "expandAllPublished",
+				"path": "[class]/ScheduleService/expandAllPublished",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 316
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "",
+				"path": "[class]/AttendanceService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "rescheduleSelected",
+				"path": "[class]/WorkbenchViewModel/rescheduleSelected",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 191
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "rescheduleSelected",
+				"path": "[class]/WorkbenchViewModel/rescheduleSelected",
+				"file": "[object File]"
+			},
+			"line": 16,
+			"lineInFile": 204
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "rescheduleSelected",
+				"path": "[class]/WorkbenchViewModel/rescheduleSelected",
+				"file": "[object File]"
+			},
+			"line": 19,
+			"lineInFile": 207
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 5
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 9
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 15
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 16
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 14,
+			"lineInFile": 18
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 17,
+			"lineInFile": 21
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 20,
+			"lineInFile": 24
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 27
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 26,
+			"lineInFile": 30
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 30,
+			"lineInFile": 34
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 35
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 37,
+			"lineInFile": 41
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 43,
+			"lineInFile": 47
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 45,
+			"lineInFile": 49
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "issueLoan",
+				"path": "[class]/LoanService/issueLoan",
+				"file": "[object File]"
+			},
+			"line": 47,
+			"lineInFile": 51
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ExternalService",
+				"functionName": "",
+				"path": "[class]/ExternalService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "",
+				"path": "[class]/EnrolmentService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'attendance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testAttendanceCorrection",
+				"path": "[class]/AcademyTests/testAttendanceCorrection",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 249
+		},
+		{
+			"message": "Undeclared property 'attendance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testMakeupPolicy",
+				"path": "[class]/AcademyTests/testMakeupPolicy",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 188
+		},
+		{
+			"message": "Undeclared property 'attendance' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testMakeupPolicy",
+				"path": "[class]/AcademyTests/testMakeupPolicy",
+				"file": "[object File]"
+			},
+			"line": 14,
+			"lineInFile": 196
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testMakeupPolicy",
+				"path": "[class]/AcademyTests/testMakeupPolicy",
+				"file": "[object File]"
+			},
+			"line": 19,
+			"lineInFile": 201
+		},
+		{
+			"message": "Undeclared property 'makeup' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testMakeupPolicy",
+				"path": "[class]/AcademyTests/testMakeupPolicy",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 205
+		},
+		{
+			"message": "Undeclared property 'makeup' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testMakeupPolicy",
+				"path": "[class]/AcademyTests/testMakeupPolicy",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 206
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "_location",
+				"path": "[class]/DemoDataSeeder/_location",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 232
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "ensureSeeded",
+				"path": "[class]/DemoDataSeeder/ensureSeeded",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "ensureSeeded",
+				"path": "[class]/DemoDataSeeder/ensureSeeded",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 12
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "ensureSeeded",
+				"path": "[class]/DemoDataSeeder/ensureSeeded",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 14
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "adjustInvoice",
+				"path": "[class]/WorkbenchViewModel/adjustInvoice",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 233
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 8
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 12
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 19
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 21,
+			"lineInFile": 25
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 35
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 37
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "EnrolmentService",
+				"functionName": "addEnsembleMember",
+				"path": "[class]/EnrolmentService/addEnsembleMember",
+				"file": "[object File]"
+			},
+			"line": 35,
+			"lineInFile": 39
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "accountRows",
+				"path": "[class]/WorkbenchViewModel/accountRows",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 109
+		},
+		{
+			"message": "Undeclared property 'leave' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testClosureAndLeaveExpansion",
+				"path": "[class]/AcademyTests/testClosureAndLeaveExpansion",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 131
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testClosureAndLeaveExpansion",
+				"path": "[class]/AcademyTests/testClosureAndLeaveExpansion",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 149
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testClosureAndLeaveExpansion",
+				"path": "[class]/AcademyTests/testClosureAndLeaveExpansion",
+				"file": "[object File]"
+			},
+			"line": 28,
+			"lineInFile": 153
+		},
+		{
+			"message": "Undeclared property 'prefsMgr' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "saveProgress",
+				"path": "[class]/TutorialController/saveProgress",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 32
+		},
+		{
+			"message": "Undeclared property 'prefsMgr' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "saveProgress",
+				"path": "[class]/TutorialController/saveProgress",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 34
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "_seed",
+				"path": "[class]/DemoDataSeeder/_seed",
+				"file": "[object File]"
+			},
+			"line": 120,
+			"lineInFile": 178
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 80
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 82
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 83
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 84
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 85
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 86
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 87
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 11,
+			"lineInFile": 90
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 14,
+			"lineInFile": 93
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 19,
+			"lineInFile": 98
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 22,
+			"lineInFile": 101
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 104
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 28,
+			"lineInFile": 107
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 31,
+			"lineInFile": 110
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 113
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 40,
+			"lineInFile": 119
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 45,
+			"lineInFile": 124
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 56,
+			"lineInFile": 135
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 63,
+			"lineInFile": 142
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "ScheduleService",
+				"functionName": "preflight",
+				"path": "[class]/ScheduleService/preflight",
+				"file": "[object File]"
+			},
+			"line": 68,
+			"lineInFile": 147
+		},
+		{
+			"message": "Undeclared property 'steps' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "getStep",
+				"path": "[class]/TutorialController/getStep",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 23
+		},
+		{
+			"message": "Undeclared property 'steps' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "getStep",
+				"path": "[class]/TutorialController/getStep",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 24
+		},
+		{
+			"message": "Undeclared property 'steps' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "getStep",
+				"path": "[class]/TutorialController/getStep",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 26
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 168
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 170
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 172
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 174
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 12,
+			"lineInFile": 179
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 13,
+			"lineInFile": 180
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "applyResolution",
+				"path": "[class]/LeaveService/applyResolution",
+				"file": "[object File]"
+			},
+			"line": 22,
+			"lineInFile": 189
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "WorkbenchViewModel",
+				"functionName": "correctAttendance",
+				"path": "[class]/WorkbenchViewModel/correctAttendance",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 221
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 300
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 302
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 13,
+			"lineInFile": 310
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 18,
+			"lineInFile": 315
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 19,
+			"lineInFile": 316
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 321
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 324
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 37,
+			"lineInFile": 334
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 39,
+			"lineInFile": 336
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LeaveService",
+				"functionName": "_toMakeup",
+				"path": "[class]/LeaveService/_toMakeup",
+				"file": "[object File]"
+			},
+			"line": 41,
+			"lineInFile": 338
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DemoDataSeeder",
+				"functionName": "_series",
+				"path": "[class]/DemoDataSeeder/_series",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 407
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "MakeupService",
+				"functionName": "",
+				"path": "[class]/MakeupService/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateProgressReport",
+				"path": "[class]/DocumentService/generateProgressReport",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 7
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateProgressReport",
+				"path": "[class]/DocumentService/generateProgressReport",
+				"file": "[object File]"
+			},
+			"line": 10,
+			"lineInFile": 14
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateProgressReport",
+				"path": "[class]/DocumentService/generateProgressReport",
+				"file": "[object File]"
+			},
+			"line": 18,
+			"lineInFile": 22
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateProgressReport",
+				"path": "[class]/DocumentService/generateProgressReport",
+				"file": "[object File]"
+			},
+			"line": 24,
+			"lineInFile": 28
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "DocumentService",
+				"functionName": "generateProgressReport",
+				"path": "[class]/DocumentService/generateProgressReport",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 29
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testRollback",
+				"path": "[class]/AcademyTests/testRollback",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 334
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testRollback",
+				"path": "[class]/AcademyTests/testRollback",
+				"file": "[object File]"
+			},
+			"line": 7,
+			"lineInFile": 336
+		},
+		{
+			"message": "Undeclared property 'steps' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "getStepCount",
+				"path": "[class]/TutorialController/getStepCount",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 29
+		},
+		{
+			"message": "Undeclared property 'prefsMgr' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "",
+				"path": "[class]/TutorialController/",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 2
+		},
+		{
+			"message": "Undeclared property 'vm' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "",
+				"path": "[class]/TutorialController/",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 3
+		},
+		{
+			"message": "Undeclared property 'steps' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "TutorialController",
+				"functionName": "",
+				"path": "[class]/TutorialController/",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 4
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 58
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 61
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 70
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 78
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 80
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "LoanService",
+				"functionName": "returnLoan",
+				"path": "[class]/LoanService/returnLoan",
+				"file": "[object File]"
+			},
+			"line": 27,
+			"lineInFile": 82
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testTeacherConflict",
+				"path": "[class]/AcademyTests/testTeacherConflict",
+				"file": "[object File]"
+			},
+			"line": 5,
+			"lineInFile": 93
+		},
+		{
+			"message": "Undeclared property 'schedule' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AcademyTests",
+				"functionName": "testTeacherConflict",
+				"path": "[class]/AcademyTests/testTeacherConflict",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 94
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 1,
+			"lineInFile": 5
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 2,
+			"lineInFile": 6
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 4,
+			"lineInFile": 8
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 6,
+			"lineInFile": 10
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 8,
+			"lineInFile": 12
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 13,
+			"lineInFile": 17
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 29,
+			"lineInFile": 33
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 30,
+			"lineInFile": 34
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 32,
+			"lineInFile": 36
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 33,
+			"lineInFile": 37
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 34,
+			"lineInFile": 38
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 40,
+			"lineInFile": 44
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "record",
+				"path": "[class]/AttendanceService/record",
+				"file": "[object File]"
+			},
+			"line": 51,
+			"lineInFile": 55
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "correct",
+				"path": "[class]/AttendanceService/correct",
+				"file": "[object File]"
+			},
+			"line": 3,
+			"lineInFile": 63
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "correct",
+				"path": "[class]/AttendanceService/correct",
+				"file": "[object File]"
+			},
+			"line": 15,
+			"lineInFile": 75
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "correct",
+				"path": "[class]/AttendanceService/correct",
+				"file": "[object File]"
+			},
+			"line": 21,
+			"lineInFile": 81
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "correct",
+				"path": "[class]/AttendanceService/correct",
+				"file": "[object File]"
+			},
+			"line": 23,
+			"lineInFile": 83
+		},
+		{
+			"message": "Undeclared property 'util' used. (550.26)",
+			"isError": false,
+			"code": {
+				"type": "classFunction",
+				"className": "AttendanceService",
+				"functionName": "correct",
+				"path": "[class]/AttendanceService/correct",
+				"file": "[object File]"
+			},
+			"line": 25,
+			"lineInFile": 85
+		}
+	]
+}

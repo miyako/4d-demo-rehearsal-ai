@@ -1,0 +1,166 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowTitle": "Preferences",
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "width": 560,
+  "height": 460,
+  "method": "method.4dm",
+  "events": [
+    "onLoad",
+    "onClicked"
+  ],
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "PrefBg": {
+          "type": "rectangle",
+          "top": 0,
+          "left": 0,
+          "width": 560,
+          "height": 460,
+          "fill": "#F6F1E7",
+          "stroke": "transparent"
+        },
+        "PrefTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 24,
+          "width": 400,
+          "height": 28,
+          "text": "Preferences",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "PrefHint": {
+          "type": "text",
+          "top": 56,
+          "left": 24,
+          "width": 500,
+          "height": 32,
+          "text": "Saved beside the application, not inside the data file. Print colours do not follow this theme.",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "normal",
+          "stroke": "#6B5E51"
+        },
+        "L1": {
+          "type": "text",
+          "top": 110,
+          "left": 24,
+          "width": 160,
+          "height": 18,
+          "text": "Operator",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "InpOperator": {
+          "type": "input",
+          "top": 132,
+          "left": 24,
+          "width": 280,
+          "height": 28,
+          "dataSource": "Form.operatorName",
+          "enterable": true,
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fill": "#FFFCF7",
+          "stroke": "#E4D7C3",
+          "events": [
+            "onDataChange"
+          ]
+        },
+        "L2": {
+          "type": "text",
+          "top": 176,
+          "left": 24,
+          "width": 160,
+          "height": 18,
+          "text": "Role",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "InpRole": {
+          "type": "input",
+          "top": 198,
+          "left": 24,
+          "width": 280,
+          "height": 28,
+          "dataSource": "Form.operatorRole",
+          "enterable": true,
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fill": "#FFFCF7",
+          "stroke": "#E4D7C3",
+          "events": [
+            "onDataChange"
+          ]
+        },
+        "L3": {
+          "type": "text",
+          "top": 242,
+          "left": 24,
+          "width": 200,
+          "height": 18,
+          "text": "Academy date",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "InpDate": {
+          "type": "input",
+          "top": 264,
+          "left": 24,
+          "width": 180,
+          "height": 28,
+          "dataSource": "Form.academyDateISO",
+          "enterable": true,
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fill": "#FFFCF7",
+          "stroke": "#E4D7C3",
+          "events": [
+            "onDataChange"
+          ]
+        },
+        "BtnSavePrefs": {
+          "type": "button",
+          "top": 360,
+          "left": 24,
+          "width": 140,
+          "height": 34,
+          "text": "Save",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnClosePrefs": {
+          "type": "button",
+          "top": 360,
+          "left": 180,
+          "width": 120,
+          "height": 34,
+          "text": "Close",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    }
+  ]
+}

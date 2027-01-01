@@ -1,0 +1,101 @@
+﻿{
+	"suite": "Northbank Rehearsal Acceptance",
+	"executedAtISO": "2027-01-01T14:49:39Z",
+	"durationMs": 321,
+	"total": 15,
+	"passed": 15,
+	"failed": 0,
+	"allPassed": true,
+	"tests": [
+		{
+			"name": "01_seed_integrity",
+			"passed": true,
+			"detail": "12+ pupils, half term skipped, Ami's 19 January lesson expanded, no occupying overlaps",
+			"durationMs": 4
+		},
+		{
+			"name": "02_teacher_conflict",
+			"passed": true,
+			"detail": "Overlapping Helena lesson rejected; a free Wednesday slot confirmed",
+			"durationMs": 1
+		},
+		{
+			"name": "03_student_conflict",
+			"passed": true,
+			"detail": "Student overlap rejected: Resource conflict",
+			"durationMs": 0
+		},
+		{
+			"name": "04_room_setup_buffer",
+			"passed": true,
+			"detail": "Room setup buffer blocked a lesson starting 5 minutes after the previous end",
+			"durationMs": 1
+		},
+		{
+			"name": "05_closure_and_leave_expansion",
+			"passed": true,
+			"detail": "Expansion created 9 lessons and skipped approved leave and half term",
+			"durationMs": 5
+		},
+		{
+			"name": "06_ensemble_capacity",
+			"passed": true,
+			"detail": "Second enrolment rejected once the ensemble was full",
+			"durationMs": 0
+		},
+		{
+			"name": "07_makeup_policy_and_single_use",
+			"passed": true,
+			"detail": "No-show created no credit; teacher cancellation created one credit that could be used once",
+			"durationMs": 2
+		},
+		{
+			"name": "08_loan_availability",
+			"passed": true,
+			"detail": "Repair and on-loan instruments rejected; one available violin issued once",
+			"durationMs": 0
+		},
+		{
+			"name": "09_finance_audit",
+			"passed": true,
+			"detail": "Overpayment wrote nothing; correction kept the original line and the statement still adds up",
+			"durationMs": 0
+		},
+		{
+			"name": "10_attendance_correction_retained",
+			"passed": true,
+			"detail": "Original Present row remains; a later Late correction was appended",
+			"durationMs": 1
+		},
+		{
+			"name": "11_sick_leave_scenario",
+			"passed": true,
+			"detail": "Helena's leave listed Ami, proposed Marcus, assigned the substitute, issued Noah a single credit, and the second report was idempotent",
+			"durationMs": 4
+		},
+		{
+			"name": "12_search",
+			"passed": true,
+			"detail": "Search returned 1 Helena matches",
+			"durationMs": 0
+		},
+		{
+			"name": "13_external_parsers_and_live",
+			"passed": true,
+			"detail": "Parsers accepted fixtures. Live Nager mode=live valid=True",
+			"durationMs": 93
+		},
+		{
+			"name": "14_native_pdfs",
+			"passed": true,
+			"detail": "Three native PDFs written; tuition line sum matches the invoice",
+			"durationMs": 164
+		},
+		{
+			"name": "15_failed_write_rolls_back",
+			"passed": true,
+			"detail": "A rejected confirmation left no session row",
+			"durationMs": 0
+		}
+	]
+}

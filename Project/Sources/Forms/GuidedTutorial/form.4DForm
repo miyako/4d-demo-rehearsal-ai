@@ -1,0 +1,166 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowTitle": "Guided tutorial",
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "width": 640,
+  "height": 460,
+  "method": "method.4dm",
+  "events": [
+    "onLoad",
+    "onClicked"
+  ],
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "TutBg": {
+          "type": "rectangle",
+          "top": 0,
+          "left": 0,
+          "width": 640,
+          "height": 460,
+          "fill": "#F6F1E7",
+          "stroke": "transparent"
+        },
+        "TutRule": {
+          "type": "rectangle",
+          "top": 0,
+          "left": 0,
+          "width": 8,
+          "height": 460,
+          "fill": "#C6A36A",
+          "stroke": "transparent"
+        },
+        "TutTitle": {
+          "type": "input",
+          "top": 28,
+          "left": 28,
+          "width": 580,
+          "height": 28,
+          "dataSource": "Form.stepTitle",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "TutCount": {
+          "type": "input",
+          "top": 64,
+          "left": 28,
+          "width": 200,
+          "height": 18,
+          "dataSource": "Form.stepCount",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#8A6A32"
+        },
+        "TutBody": {
+          "type": "input",
+          "top": 100,
+          "left": 28,
+          "width": 580,
+          "height": 140,
+          "dataSource": "Form.stepSummary",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fontWeight": "bold",
+          "stroke": "#2A2118"
+        },
+        "TutHint": {
+          "type": "input",
+          "top": 250,
+          "left": 28,
+          "width": 580,
+          "height": 60,
+          "dataSource": "Form.stepHint",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#6B5E51"
+        },
+        "TutStatus": {
+          "type": "input",
+          "top": 320,
+          "left": 28,
+          "width": 580,
+          "height": 22,
+          "dataSource": "Form.stepStatus",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "BtnTutBack": {
+          "type": "button",
+          "top": 380,
+          "left": 28,
+          "width": 100,
+          "height": 34,
+          "text": "Back",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnTutApply": {
+          "type": "button",
+          "top": 380,
+          "left": 140,
+          "width": 180,
+          "height": 34,
+          "text": "Do this step",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnTutNext": {
+          "type": "button",
+          "top": 380,
+          "left": 332,
+          "width": 120,
+          "height": 34,
+          "text": "Next",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnTutClose": {
+          "type": "button",
+          "top": 380,
+          "left": 464,
+          "width": 120,
+          "height": 34,
+          "text": "Close",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    }
+  ]
+}

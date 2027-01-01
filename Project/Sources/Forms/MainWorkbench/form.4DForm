@@ -1,0 +1,1655 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowTitle": "Rehearsal \u2014 Northbank Music Academy",
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 1100,
+  "windowMinHeight": 680,
+  "width": 1280,
+  "height": 820,
+  "menuBar": "Menu Bar #1",
+  "method": "method.4dm",
+  "events": [
+    "onLoad",
+    "onClicked",
+    "onDataChange",
+    "onSelectionChange"
+  ],
+  "pages": [
+    {
+      "objects": {
+        "ContentBg": {
+          "type": "rectangle",
+          "top": 0,
+          "left": 228,
+          "width": 1052,
+          "height": 820,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "fill": "#F6F1E7",
+          "stroke": "transparent"
+        },
+        "Sidebar": {
+          "type": "rectangle",
+          "top": 0,
+          "left": 0,
+          "width": 228,
+          "height": 820,
+          "fill": "#1C1712",
+          "stroke": "transparent"
+        },
+        "Brand": {
+          "type": "text",
+          "top": 22,
+          "left": 18,
+          "width": 190,
+          "height": 24,
+          "text": "Rehearsal",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#C6A36A"
+        },
+        "Org": {
+          "type": "text",
+          "top": 48,
+          "left": 18,
+          "width": 190,
+          "height": 32,
+          "text": "Northbank Music Academy",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "fontWeight": "normal",
+          "stroke": "#E7D7B8"
+        },
+        "NavToday": {
+          "type": "button",
+          "top": 96,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Today",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavTerm": {
+          "type": "button",
+          "top": 132,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Term",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavLeave": {
+          "type": "button",
+          "top": 168,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Leave",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavStudents": {
+          "type": "button",
+          "top": 204,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Pupils",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavTeachers": {
+          "type": "button",
+          "top": 240,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Teachers",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavAttendance": {
+          "type": "button",
+          "top": 276,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Attendance",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavAccounts": {
+          "type": "button",
+          "top": 312,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Accounts",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavSearch": {
+          "type": "button",
+          "top": 348,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Search",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavTutorial": {
+          "type": "button",
+          "top": 720,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Guided tutorial",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "NavPrefs": {
+          "type": "button",
+          "top": 756,
+          "left": 14,
+          "width": 200,
+          "height": 32,
+          "text": "Preferences",
+          "class": "nb-nav-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "StatusLine": {
+          "type": "input",
+          "top": 680,
+          "left": 18,
+          "width": 190,
+          "height": 36,
+          "dataSource": "Form.statusMessage",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 10,
+          "stroke": "#E7D7B8"
+        }
+      }
+    },
+    {
+      "objects": {
+        "TodayCard": {
+          "type": "rectangle",
+          "top": 18,
+          "left": 246,
+          "width": 1000,
+          "height": 92,
+          "fill": "#FFFCF7",
+          "stroke": "#E4D7C3"
+        },
+        "TodayTitle": {
+          "type": "text",
+          "top": 26,
+          "left": 262,
+          "width": 420,
+          "height": 24,
+          "text": "Today at the academy",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712",
+          "class": "nb-title"
+        },
+        "TodayDate": {
+          "type": "input",
+          "top": 52,
+          "left": 262,
+          "width": 180,
+          "height": 22,
+          "dataSource": "Form.academyDateText",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 14,
+          "fontWeight": "bold",
+          "stroke": "#2A2118"
+        },
+        "K1": {
+          "type": "text",
+          "top": 28,
+          "left": 500,
+          "width": 120,
+          "height": 16,
+          "text": "Lessons",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "stroke": "#8A6A32"
+        },
+        "K1v": {
+          "type": "input",
+          "top": 46,
+          "left": 500,
+          "width": 80,
+          "height": 28,
+          "dataSource": "Form.dash.todayCount",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "K2": {
+          "type": "text",
+          "top": 28,
+          "left": 620,
+          "width": 140,
+          "height": 16,
+          "text": "Open credits",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "stroke": "#8A6A32"
+        },
+        "K2v": {
+          "type": "input",
+          "top": 46,
+          "left": 620,
+          "width": 80,
+          "height": 28,
+          "dataSource": "Form.dash.openCredits",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "K3": {
+          "type": "text",
+          "top": 28,
+          "left": 760,
+          "width": 140,
+          "height": 16,
+          "text": "Balance GBP",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "stroke": "#8A6A32"
+        },
+        "K3v": {
+          "type": "input",
+          "top": 46,
+          "left": 760,
+          "width": 140,
+          "height": 28,
+          "dataSource": "Form.dash.balanceText",
+          "enterable": false,
+          "borderStyle": "none",
+          "fill": "transparent",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "TodayHint": {
+          "type": "text",
+          "top": 118,
+          "left": 246,
+          "width": 700,
+          "height": 18,
+          "text": "Confirmed lessons for the academy date. Helena's cover is not applied until you report it.",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "normal",
+          "stroke": "#6B5E51"
+        },
+        "BtnMarkPresent": {
+          "type": "button",
+          "top": 146,
+          "left": 246,
+          "width": 150,
+          "height": 30,
+          "text": "Mark present",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnNoShow": {
+          "type": "button",
+          "top": 146,
+          "left": 406,
+          "width": 140,
+          "height": 30,
+          "text": "No-show",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnRefreshExternal": {
+          "type": "button",
+          "top": 146,
+          "left": 556,
+          "width": 180,
+          "height": 30,
+          "text": "Refresh external",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnExportPdfs": {
+          "type": "button",
+          "top": 146,
+          "left": 746,
+          "width": 160,
+          "height": 30,
+          "text": "Export PDFs",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "lbToday": {
+          "type": "listbox",
+          "top": 224,
+          "left": 246,
+          "width": 1000,
+          "height": 540,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.todayRows",
+          "currentItemSource": "Form.selectedToday",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbToday_sessionDate",
+              "dataSource": "This.sessionDate",
+              "width": 86,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_sessionDate",
+                "text": "Date"
+              },
+              "footer": {
+                "name": "f_lbToday_sessionDate",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_startText",
+              "dataSource": "This.startText",
+              "width": 54,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_startText",
+                "text": "Start"
+              },
+              "footer": {
+                "name": "f_lbToday_startText",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_endText",
+              "dataSource": "This.endText",
+              "width": 54,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_endText",
+                "text": "End"
+              },
+              "footer": {
+                "name": "f_lbToday_endText",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_teacherName",
+              "dataSource": "This.teacherName",
+              "width": 128,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_teacherName",
+                "text": "Teacher"
+              },
+              "footer": {
+                "name": "f_lbToday_teacherName",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_subjectName",
+              "dataSource": "This.subjectName",
+              "width": 108,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_subjectName",
+                "text": "Subject"
+              },
+              "footer": {
+                "name": "f_lbToday_subjectName",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_roomCode",
+              "dataSource": "This.roomCode",
+              "width": 72,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_roomCode",
+                "text": "Room"
+              },
+              "footer": {
+                "name": "f_lbToday_roomCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_pupils",
+              "dataSource": "This.pupils",
+              "width": 400,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_pupils",
+                "text": "Pupils"
+              },
+              "footer": {
+                "name": "f_lbToday_pupils",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbToday_status",
+              "dataSource": "This.status",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbToday_status",
+                "text": "Status"
+              },
+              "footer": {
+                "name": "f_lbToday_status",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        },
+        "WeekChart": {
+          "type": "input",
+          "top": 178,
+          "left": 246,
+          "width": 980,
+          "height": 36,
+          "dataSource": "Form.weekSummary",
+          "dataSourceTypeHint": "text",
+          "enterable": false,
+          "focusable": false,
+          "borderStyle": "none",
+          "fill": "#FFFCF7",
+          "stroke": "#E4D3B4",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fontWeight": "bold",
+          "textColor": "#1C1712"
+        }
+      }
+    },
+    {
+      "objects": {
+        "TermTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 500,
+          "height": 24,
+          "text": "Published fortnight",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "TermHint": {
+          "type": "text",
+          "top": 50,
+          "left": 246,
+          "width": 760,
+          "height": 18,
+          "text": "Spring 2027 expands around half term. 16 February is closed.",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "normal",
+          "stroke": "#6B5E51"
+        },
+        "lbTerm": {
+          "type": "listbox",
+          "top": 80,
+          "left": 246,
+          "width": 1000,
+          "height": 680,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.termRows",
+          "currentItemSource": "Form.selectedTerm",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbTerm_sessionDate",
+              "dataSource": "This.sessionDate",
+              "width": 86,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_sessionDate",
+                "text": "Date"
+              },
+              "footer": {
+                "name": "f_lbTerm_sessionDate",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_startText",
+              "dataSource": "This.startText",
+              "width": 54,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_startText",
+                "text": "Start"
+              },
+              "footer": {
+                "name": "f_lbTerm_startText",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_endText",
+              "dataSource": "This.endText",
+              "width": 54,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_endText",
+                "text": "End"
+              },
+              "footer": {
+                "name": "f_lbTerm_endText",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_teacherName",
+              "dataSource": "This.teacherName",
+              "width": 128,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_teacherName",
+                "text": "Teacher"
+              },
+              "footer": {
+                "name": "f_lbTerm_teacherName",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_subjectName",
+              "dataSource": "This.subjectName",
+              "width": 108,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_subjectName",
+                "text": "Subject"
+              },
+              "footer": {
+                "name": "f_lbTerm_subjectName",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_roomCode",
+              "dataSource": "This.roomCode",
+              "width": 72,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_roomCode",
+                "text": "Room"
+              },
+              "footer": {
+                "name": "f_lbTerm_roomCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_pupils",
+              "dataSource": "This.pupils",
+              "width": 400,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_pupils",
+                "text": "Pupils"
+              },
+              "footer": {
+                "name": "f_lbTerm_pupils",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTerm_status",
+              "dataSource": "This.status",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTerm_status",
+                "text": "Status"
+              },
+              "footer": {
+                "name": "f_lbTerm_status",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "LeaveTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 640,
+          "height": 24,
+          "text": "Helena Voss is unwell",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "LeaveHint": {
+          "type": "text",
+          "top": 50,
+          "left": 246,
+          "width": 760,
+          "height": 32,
+          "text": "19\u201321 January. Proposals are suggestions. Confirmation still checks teacher, pupil, and room.",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "normal",
+          "stroke": "#6B5E51"
+        },
+        "BtnReportLeave": {
+          "type": "button",
+          "top": 90,
+          "left": 246,
+          "width": 170,
+          "height": 32,
+          "text": "Report sick leave",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnSubstitute": {
+          "type": "button",
+          "top": 90,
+          "left": 426,
+          "width": 170,
+          "height": 32,
+          "text": "Assign substitute",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnReschedule": {
+          "type": "button",
+          "top": 90,
+          "left": 606,
+          "width": 150,
+          "height": 32,
+          "text": "Reschedule",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnMakeup": {
+          "type": "button",
+          "top": 90,
+          "left": 766,
+          "width": 180,
+          "height": 32,
+          "text": "Issue make-up credit",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnPrintPack": {
+          "type": "button",
+          "top": 132,
+          "left": 246,
+          "width": 200,
+          "height": 30,
+          "text": "Print substitution pack",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "lbLeave": {
+          "type": "listbox",
+          "top": 176,
+          "left": 246,
+          "width": 1000,
+          "height": 580,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.leaveRows",
+          "currentItemSource": "Form.selectedLeave",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbLeave_sessionDate",
+              "dataSource": "This.sessionDate",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLeave_sessionDate",
+                "text": "Date"
+              },
+              "footer": {
+                "name": "f_lbLeave_sessionDate",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLeave_timeText",
+              "dataSource": "This.timeText",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLeave_timeText",
+                "text": "Time"
+              },
+              "footer": {
+                "name": "f_lbLeave_timeText",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLeave_sessionCode",
+              "dataSource": "This.sessionCode",
+              "width": 180,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLeave_sessionCode",
+                "text": "Lesson"
+              },
+              "footer": {
+                "name": "f_lbLeave_sessionCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLeave_pupils",
+              "dataSource": "This.pupils",
+              "width": 220,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLeave_pupils",
+                "text": "Pupils"
+              },
+              "footer": {
+                "name": "f_lbLeave_pupils",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLeave_substitutes",
+              "dataSource": "This.substitutes",
+              "width": 280,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLeave_substitutes",
+                "text": "Free substitutes"
+              },
+              "footer": {
+                "name": "f_lbLeave_substitutes",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "PupilTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 400,
+          "height": 24,
+          "text": "Pupils",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "lbPupils": {
+          "type": "listbox",
+          "top": 60,
+          "left": 246,
+          "width": 1000,
+          "height": 700,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.studentRows",
+          "currentItemSource": "Form.selectedStudent",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbPupils_studentCode",
+              "dataSource": "This.studentCode",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_studentCode",
+                "text": "Code"
+              },
+              "footer": {
+                "name": "f_lbPupils_studentCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbPupils_pupil",
+              "dataSource": "This.pupil",
+              "width": 180,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_pupil",
+                "text": "Pupil"
+              },
+              "footer": {
+                "name": "f_lbPupils_pupil",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbPupils_levelName",
+              "dataSource": "This.levelName",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_levelName",
+                "text": "Level"
+              },
+              "footer": {
+                "name": "f_lbPupils_levelName",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbPupils_instrument",
+              "dataSource": "This.instrument",
+              "width": 110,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_instrument",
+                "text": "Instrument"
+              },
+              "footer": {
+                "name": "f_lbPupils_instrument",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbPupils_house",
+              "dataSource": "This.house",
+              "width": 180,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_house",
+                "text": "House"
+              },
+              "footer": {
+                "name": "f_lbPupils_house",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbPupils_access",
+              "dataSource": "This.access",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbPupils_access",
+                "text": "Access"
+              },
+              "footer": {
+                "name": "f_lbPupils_access",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "TeacherTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 400,
+          "height": 24,
+          "text": "Teachers",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "lbTeachers": {
+          "type": "listbox",
+          "top": 60,
+          "left": 246,
+          "width": 1000,
+          "height": 700,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.teacherRows",
+          "currentItemSource": "Form.selectedTeacher",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbTeachers_teacherCode",
+              "dataSource": "This.teacherCode",
+              "width": 110,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTeachers_teacherCode",
+                "text": "Code"
+              },
+              "footer": {
+                "name": "f_lbTeachers_teacherCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTeachers_teacher",
+              "dataSource": "This.teacher",
+              "width": 180,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTeachers_teacher",
+                "text": "Teacher"
+              },
+              "footer": {
+                "name": "f_lbTeachers_teacher",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTeachers_subjects",
+              "dataSource": "This.subjects",
+              "width": 240,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTeachers_subjects",
+                "text": "Qualified"
+              },
+              "footer": {
+                "name": "f_lbTeachers_subjects",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTeachers_cap",
+              "dataSource": "This.cap",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTeachers_cap",
+                "text": "Weekly min"
+              },
+              "footer": {
+                "name": "f_lbTeachers_cap",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbTeachers_kind",
+              "dataSource": "This.kind",
+              "width": 110,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbTeachers_kind",
+                "text": "Kind"
+              },
+              "footer": {
+                "name": "f_lbTeachers_kind",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "AttTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 400,
+          "height": 24,
+          "text": "Attendance",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "AttHint": {
+          "type": "text",
+          "top": 50,
+          "left": 246,
+          "width": 700,
+          "height": 18,
+          "text": "A correction is a new row. The original mark stays.",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "fontWeight": "normal",
+          "stroke": "#6B5E51"
+        },
+        "BtnCorrect": {
+          "type": "button",
+          "top": 78,
+          "left": 246,
+          "width": 180,
+          "height": 30,
+          "text": "Correct as late",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "lbAttendance": {
+          "type": "listbox",
+          "top": 120,
+          "left": 246,
+          "width": 1000,
+          "height": 640,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.attendanceRows",
+          "currentItemSource": "Form.selectedAttendance",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbAttendance_pupil",
+              "dataSource": "This.pupil",
+              "width": 160,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAttendance_pupil",
+                "text": "Pupil"
+              },
+              "footer": {
+                "name": "f_lbAttendance_pupil",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAttendance_sessionCode",
+              "dataSource": "This.sessionCode",
+              "width": 180,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAttendance_sessionCode",
+                "text": "Lesson"
+              },
+              "footer": {
+                "name": "f_lbAttendance_sessionCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAttendance_mark",
+              "dataSource": "This.mark",
+              "width": 120,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAttendance_mark",
+                "text": "Mark"
+              },
+              "footer": {
+                "name": "f_lbAttendance_mark",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAttendance_correction",
+              "dataSource": "This.correction",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAttendance_correction",
+                "text": "Row"
+              },
+              "footer": {
+                "name": "f_lbAttendance_correction",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAttendance_note",
+              "dataSource": "This.note",
+              "width": 240,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAttendance_note",
+                "text": "Note"
+              },
+              "footer": {
+                "name": "f_lbAttendance_note",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "AccTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 400,
+          "height": 24,
+          "text": "Accounts and loans",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "BtnPay": {
+          "type": "button",
+          "top": 56,
+          "left": 246,
+          "width": 140,
+          "height": 30,
+          "text": "Take \u00a320",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "BtnAdjust": {
+          "type": "button",
+          "top": 56,
+          "left": 396,
+          "width": 160,
+          "height": 30,
+          "text": "Adjust \u2212\u00a35",
+          "class": "nb-secondary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "lbAccounts": {
+          "type": "listbox",
+          "top": 100,
+          "left": 246,
+          "width": 1000,
+          "height": 280,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.accountRows",
+          "currentItemSource": "Form.selectedAccount",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbAccounts_invoiceNumber",
+              "dataSource": "This.invoiceNumber",
+              "width": 120,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_invoiceNumber",
+                "text": "Invoice"
+              },
+              "footer": {
+                "name": "f_lbAccounts_invoiceNumber",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAccounts_pupil",
+              "dataSource": "This.pupil",
+              "width": 160,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_pupil",
+                "text": "Pupil"
+              },
+              "footer": {
+                "name": "f_lbAccounts_pupil",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAccounts_status",
+              "dataSource": "This.status",
+              "width": 90,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_status",
+                "text": "Status"
+              },
+              "footer": {
+                "name": "f_lbAccounts_status",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAccounts_total",
+              "dataSource": "This.total",
+              "width": 80,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_total",
+                "text": "Total"
+              },
+              "footer": {
+                "name": "f_lbAccounts_total",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAccounts_balance",
+              "dataSource": "This.balance",
+              "width": 80,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_balance",
+                "text": "Balance"
+              },
+              "footer": {
+                "name": "f_lbAccounts_balance",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbAccounts_due",
+              "dataSource": "This.due",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbAccounts_due",
+                "text": "Due"
+              },
+              "footer": {
+                "name": "f_lbAccounts_due",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        },
+        "lbLoans": {
+          "type": "listbox",
+          "top": 400,
+          "left": 246,
+          "width": 1000,
+          "height": 360,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.loanRows",
+          "currentItemSource": "Form.selectedLoan",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbLoans_instrumentCode",
+              "dataSource": "This.instrumentCode",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLoans_instrumentCode",
+                "text": "Code"
+              },
+              "footer": {
+                "name": "f_lbLoans_instrumentCode",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLoans_name",
+              "dataSource": "This.name",
+              "width": 200,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLoans_name",
+                "text": "Instrument"
+              },
+              "footer": {
+                "name": "f_lbLoans_name",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLoans_status",
+              "dataSource": "This.status",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLoans_status",
+                "text": "Status"
+              },
+              "footer": {
+                "name": "f_lbLoans_status",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLoans_condition",
+              "dataSource": "This.condition",
+              "width": 100,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLoans_condition",
+                "text": "Condition"
+              },
+              "footer": {
+                "name": "f_lbLoans_condition",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbLoans_value",
+              "dataSource": "This.value",
+              "width": 80,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbLoans_value",
+                "text": "Value"
+              },
+              "footer": {
+                "name": "f_lbLoans_value",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "SearchTitle": {
+          "type": "text",
+          "top": 22,
+          "left": 246,
+          "width": 400,
+          "height": 24,
+          "text": "Search",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "stroke": "#1C1712"
+        },
+        "InpSearch": {
+          "type": "input",
+          "top": 58,
+          "left": 246,
+          "width": 360,
+          "height": 28,
+          "dataSource": "Form.searchQuery",
+          "enterable": true,
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "fill": "#FFFCF7",
+          "stroke": "#E4D7C3",
+          "events": [
+            "onDataChange"
+          ]
+        },
+        "BtnSearch": {
+          "type": "button",
+          "top": 56,
+          "left": 620,
+          "width": 120,
+          "height": 32,
+          "text": "Search",
+          "class": "nb-primary-btn",
+          "events": [
+            "onClick"
+          ]
+        },
+        "lbSearch": {
+          "type": "listbox",
+          "top": 104,
+          "left": 246,
+          "width": 1000,
+          "height": 650,
+          "sizingX": "grow",
+          "sizingY": "grow",
+          "listboxType": "collection",
+          "dataSource": "Form.searchRows",
+          "currentItemSource": "Form.selectedSearch",
+          "resizingMode": "legacy",
+          "rowHeight": "24px",
+          "selectionMode": "single",
+          "class": "nb-listbox",
+          "events": [
+            "onSelectionChange",
+            "onClick"
+          ],
+          "columns": [
+            {
+              "name": "lbSearch_kind",
+              "dataSource": "This.kind",
+              "width": 110,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbSearch_kind",
+                "text": "Kind"
+              },
+              "footer": {
+                "name": "f_lbSearch_kind",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbSearch_code",
+              "dataSource": "This.code",
+              "width": 120,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbSearch_code",
+                "text": "Code"
+              },
+              "footer": {
+                "name": "f_lbSearch_code",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbSearch_label",
+              "dataSource": "This.label",
+              "width": 200,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbSearch_label",
+                "text": "Name"
+              },
+              "footer": {
+                "name": "f_lbSearch_label",
+                "truncateMode": "none"
+              }
+            },
+            {
+              "name": "lbSearch_detail",
+              "dataSource": "This.detail",
+              "width": 240,
+              "enterable": false,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_lbSearch_detail",
+                "text": "Detail"
+              },
+              "footer": {
+                "name": "f_lbSearch_detail",
+                "truncateMode": "none"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

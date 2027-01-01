@@ -1,0 +1,14 @@
+.reference/
+Data/
+DerivedData/
+Logs/
+userPreferences.*
+*.4DIndy
+*.4DIndx
+*.journal
+*.Match
+site/node_modules/
+site/dist/
+.DS_Store
+
+site/.astro/

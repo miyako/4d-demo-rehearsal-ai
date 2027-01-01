@@ -1,0 +1,47 @@
+/* Rehearsal desk — ink, brass, parchment */
+
+.nb-title {
+	fontFamily: "Helvetica Neue";
+	fontSize: 18;
+	fontWeight: bold;
+}
+
+.nb-nav-btn {
+	fontFamily: "Helvetica Neue";
+	fontSize: 13;
+	fontWeight: bold;
+	textAlign: left;
+}
+
+.nb-primary-btn {
+	fontFamily: "Helvetica Neue";
+	fontSize: 12;
+	fontWeight: bold;
+}
+
+.nb-secondary-btn {
+	fontFamily: "Helvetica Neue";
+	fontSize: 12;
+}
+
+.nb-listbox {
+	fontFamily: "Helvetica Neue";
+	fontSize: 12;
+	borderStyle: solid;
+}
+
+@media (prefers-color-scheme: light) {
+	.nb-title { stroke: #1C1712; }
+	.nb-nav-btn { fill: #1C1712; stroke: #E7D7B8; }
+	.nb-primary-btn { fill: #C6A36A; stroke: #1C1712; }
+	.nb-secondary-btn { fill: #F6F1E7; stroke: #1C1712; }
+	.nb-listbox { fill: #FFFCF7; alternateFill: #F6F1E7; stroke: #1C1712; }
+}
+
+@media (prefers-color-scheme: dark) {
+	.nb-title { stroke: #F6F1E7; }
+	.nb-nav-btn { fill: #1C1712; stroke: #E7D7B8; }
+	.nb-primary-btn { fill: #8A6A32; stroke: #F6F1E7; }
+	.nb-secondary-btn { fill: #2A2118; stroke: #E7D7B8; }
+	.nb-listbox { fill: #2A2118; alternateFill: #1C1712; stroke: #E7D7B8; }
+}

@@ -1,0 +1,6 @@
+﻿{
+	"mode": "verify",
+	"executedAtISO": "2027-01-01T14:49:44Z",
+	"passed": true,
+	"detail": "S-PERSIST survived a full tool4d restart and was removed."
+}

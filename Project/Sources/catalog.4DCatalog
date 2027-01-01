@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="Rehearsal" uuid="B0000000000000000000000000000001" collation_locale="en-gb">
+  <schema name="DEFAULT_SCHEMA"/>
+  <table name="Locations" uuid="A0001000000000000000000000000000" id="1">
+    <field name="ID" uuid="F0101000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="locationCode" uuid="F0102000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="locationName" uuid="F0103000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="addressLine" uuid="F0104000000000000000000000000000" type="10" id="4" limiting_length="160"/>
+    <field name="city" uuid="F0105000000000000000000000000000" type="10" id="5" limiting_length="60"/>
+    <field name="postcode" uuid="F0106000000000000000000000000000" type="10" id="6" limiting_length="16"/>
+    <field name="latitude" uuid="F0107000000000000000000000000000" type="6" id="7"/>
+    <field name="longitude" uuid="F0108000000000000000000000000000" type="6" id="8"/>
+    <field name="geocodeSource" uuid="F0109000000000000000000000000000" type="10" id="9" limiting_length="40"/>
+    <field name="geocodedAtISO" uuid="F0110000000000000000000000000000" type="10" id="10" limiting_length="32"/>
+    <field name="isActive" uuid="F0111000000000000000000000000000" type="1" id="11"/>
+    <field name="notes" uuid="F0112000000000000000000000000000" type="14" id="12"/>
+    <primary_key field_name="ID" field_uuid="F0101000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Teaching sites. Two Northbank houses: Riverside and Hill.</comment>
+    </table_extra>
+  </table>
+  <table name="Students" uuid="A0002000000000000000000000000000" id="2">
+    <field name="ID" uuid="F0201000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="studentCode" uuid="F0202000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="givenName" uuid="F0203000000000000000000000000000" type="10" id="3" limiting_length="60" not_null="true"/>
+    <field name="familyName" uuid="F0204000000000000000000000000000" type="10" id="4" limiting_length="60" not_null="true"/>
+    <field name="dateOfBirth" uuid="F0205000000000000000000000000000" type="8" id="5"/>
+    <field name="levelName" uuid="F0206000000000000000000000000000" type="10" id="6" limiting_length="40"/>
+    <field name="primaryInstrument" uuid="F0207000000000000000000000000000" type="10" id="7" limiting_length="40"/>
+    <field name="locationID" uuid="F0208000000000000000000000000000" type="4" id="8" not_null="true"/>
+    <field name="emergencyName" uuid="F0209000000000000000000000000000" type="10" id="9" limiting_length="80"/>
+    <field name="emergencyPhone" uuid="F0210000000000000000000000000000" type="10" id="10" limiting_length="40"/>
+    <field name="consentPhoto" uuid="F0211000000000000000000000000000" type="1" id="11"/>
+    <field name="consentMedical" uuid="F0212000000000000000000000000000" type="1" id="12"/>
+    <field name="needsAccessible" uuid="F0213000000000000000000000000000" type="1" id="13"/>
+    <field name="medicalNotes" uuid="F0214000000000000000000000000000" type="14" id="14"/>
+    <field name="isActive" uuid="F0215000000000000000000000000000" type="1" id="15"/>
+    <field name="enrolledOn" uuid="F0216000000000000000000000000000" type="8" id="16"/>
+    <primary_key field_name="ID" field_uuid="F0201000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Enrolled pupils, consent, emergency contact, and access needs.</comment>
+    </table_extra>
+  </table>
+  <table name="Guardians" uuid="A0003000000000000000000000000000" id="3">
+    <field name="ID" uuid="F0301000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="guardianCode" uuid="F0302000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="givenName" uuid="F0303000000000000000000000000000" type="10" id="3" limiting_length="60" not_null="true"/>
+    <field name="familyName" uuid="F0304000000000000000000000000000" type="10" id="4" limiting_length="60" not_null="true"/>
+    <field name="email" uuid="F0305000000000000000000000000000" type="10" id="5" limiting_length="120"/>
+    <field name="phone" uuid="F0306000000000000000000000000000" type="10" id="6" limiting_length="40"/>
+    <field name="relationshipLabel" uuid="F0307000000000000000000000000000" type="10" id="7" limiting_length="40"/>
+    <primary_key field_name="ID" field_uuid="F0301000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Parents and carers who may be contacted or collect a pupil.</comment>
+    </table_extra>
+  </table>
+  <table name="StudentGuardians" uuid="A0004000000000000000000000000000" id="4">
+    <field name="ID" uuid="F0401000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="studentID" uuid="F0402000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="guardianID" uuid="F0403000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="isPrimary" uuid="F0404000000000000000000000000000" type="1" id="4"/>
+    <field name="canCollect" uuid="F0405000000000000000000000000000" type="1" id="5"/>
+    <primary_key field_name="ID" field_uuid="F0401000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Junction of pupils and guardians. One primary contact.</comment>
+    </table_extra>
+  </table>
+  <table name="Teachers" uuid="A0005000000000000000000000000000" id="5">
+    <field name="ID" uuid="F0501000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="teacherCode" uuid="F0502000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="givenName" uuid="F0503000000000000000000000000000" type="10" id="3" limiting_length="60" not_null="true"/>
+    <field name="familyName" uuid="F0504000000000000000000000000000" type="10" id="4" limiting_length="60" not_null="true"/>
+    <field name="email" uuid="F0505000000000000000000000000000" type="10" id="5" limiting_length="120"/>
+    <field name="phone" uuid="F0506000000000000000000000000000" type="10" id="6" limiting_length="40"/>
+    <field name="homeLocationID" uuid="F0507000000000000000000000000000" type="4" id="7" not_null="true"/>
+    <field name="weeklyMinuteCap" uuid="F0508000000000000000000000000000" type="4" id="8"/>
+    <field name="isActive" uuid="F0509000000000000000000000000000" type="1" id="9"/>
+    <field name="employmentKind" uuid="F0510000000000000000000000000000" type="10" id="10" limiting_length="24"/>
+    <primary_key field_name="ID" field_uuid="F0501000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Teaching staff, home studio, and weekly minute capacity.</comment>
+    </table_extra>
+  </table>
+  <table name="Subjects" uuid="A0006000000000000000000000000000" id="6">
+    <field name="ID" uuid="F0601000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="subjectCode" uuid="F0602000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="subjectName" uuid="F0603000000000000000000000000000" type="10" id="3" limiting_length="60" not_null="true"/>
+    <field name="familyName" uuid="F0604000000000000000000000000000" type="10" id="4" limiting_length="40"/>
+    <field name="defaultMinutes" uuid="F0605000000000000000000000000000" type="4" id="5"/>
+    <field name="isEnsembleSubject" uuid="F0606000000000000000000000000000" type="1" id="6"/>
+    <primary_key field_name="ID" field_uuid="F0601000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Approved teaching subjects and default lesson length.</comment>
+    </table_extra>
+  </table>
+  <table name="TeacherSubjects" uuid="A0007000000000000000000000000000" id="7">
+    <field name="ID" uuid="F0701000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="teacherID" uuid="F0702000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="subjectID" uuid="F0703000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="qualificationNote" uuid="F0704000000000000000000000000000" type="10" id="4" limiting_length="120"/>
+    <field name="approvedOn" uuid="F0705000000000000000000000000000" type="8" id="5"/>
+    <primary_key field_name="ID" field_uuid="F0701000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Qualifications that authorise a teacher to confirm a subject.</comment>
+    </table_extra>
+  </table>
+  <table name="AvailabilityWindows" uuid="A0008000000000000000000000000000" id="8">
+    <field name="ID" uuid="F0801000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="teacherID" uuid="F0802000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="weekdayNum" uuid="F0803000000000000000000000000000" type="4" id="3"/>
+    <field name="startMin" uuid="F0804000000000000000000000000000" type="4" id="4"/>
+    <field name="endMin" uuid="F0805000000000000000000000000000" type="4" id="5"/>
+    <field name="locationID" uuid="F0806000000000000000000000000000" type="4" id="6"/>
+    <primary_key field_name="ID" field_uuid="F0801000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Recurring weekly availability. A guide for proposals, not a booking.</comment>
+    </table_extra>
+  </table>
+  <table name="TeacherLeaves" uuid="A0009000000000000000000000000000" id="9">
+    <field name="ID" uuid="F0901000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="teacherID" uuid="F0902000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="leaveKind" uuid="F0903000000000000000000000000000" type="10" id="3" limiting_length="24" not_null="true"/>
+    <field name="status" uuid="F0904000000000000000000000000000" type="10" id="4" limiting_length="24" not_null="true"/>
+    <field name="startDate" uuid="F0905000000000000000000000000000" type="8" id="5"/>
+    <field name="endDate" uuid="F0906000000000000000000000000000" type="8" id="6"/>
+    <field name="reasonText" uuid="F0907000000000000000000000000000" type="14" id="7"/>
+    <field name="reportedAtISO" uuid="F0908000000000000000000000000000" type="10" id="8" limiting_length="32"/>
+    <field name="approvedBy" uuid="F0909000000000000000000000000000" type="10" id="9" limiting_length="80"/>
+    <field name="idempotencyKey" uuid="F0910000000000000000000000000000" type="10" id="10" limiting_length="64"/>
+    <primary_key field_name="ID" field_uuid="F0901000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Approved absence. Recurring expansion skips these dates.</comment>
+    </table_extra>
+  </table>
+  <table name="Rooms" uuid="A0010000000000000000000000000000" id="10">
+    <field name="ID" uuid="F1001000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="roomCode" uuid="F1002000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="roomName" uuid="F1003000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="locationID" uuid="F1004000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="capacity" uuid="F1005000000000000000000000000000" type="4" id="5"/>
+    <field name="setupMinutes" uuid="F1006000000000000000000000000000" type="4" id="6"/>
+    <field name="hasPiano" uuid="F1007000000000000000000000000000" type="1" id="7"/>
+    <field name="isAccessible" uuid="F1008000000000000000000000000000" type="1" id="8"/>
+    <field name="isOutdoor" uuid="F1009000000000000000000000000000" type="1" id="9"/>
+    <field name="isActive" uuid="F1010000000000000000000000000000" type="1" id="10"/>
+    <primary_key field_name="ID" field_uuid="F1001000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Studios and ensemble rooms, including setup buffer and access.</comment>
+    </table_extra>
+  </table>
+  <table name="Terms" uuid="A0011000000000000000000000000000" id="11">
+    <field name="ID" uuid="F1101000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="termCode" uuid="F1102000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="termName" uuid="F1103000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="startDate" uuid="F1104000000000000000000000000000" type="8" id="4"/>
+    <field name="endDate" uuid="F1105000000000000000000000000000" type="8" id="5"/>
+    <field name="isPublished" uuid="F1106000000000000000000000000000" type="1" id="6"/>
+    <primary_key field_name="ID" field_uuid="F1101000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Academic terms that bound recurring expansion.</comment>
+    </table_extra>
+  </table>
+  <table name="Closures" uuid="A0012000000000000000000000000000" id="12">
+    <field name="ID" uuid="F1201000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="closureCode" uuid="F1202000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="locationID" uuid="F1203000000000000000000000000000" type="4" id="3"/>
+    <field name="startDate" uuid="F1204000000000000000000000000000" type="8" id="4"/>
+    <field name="endDate" uuid="F1205000000000000000000000000000" type="8" id="5"/>
+    <field name="reasonText" uuid="F1206000000000000000000000000000" type="10" id="6" limiting_length="160"/>
+    <field name="sourceName" uuid="F1207000000000000000000000000000" type="10" id="7" limiting_length="40"/>
+    <primary_key field_name="ID" field_uuid="F1201000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Holidays and shutdowns. locationID 0 means both houses.</comment>
+    </table_extra>
+  </table>
+  <table name="TuitionPlans" uuid="A0013000000000000000000000000000" id="13">
+    <field name="ID" uuid="F1301000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="planCode" uuid="F1302000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="planName" uuid="F1303000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="cadence" uuid="F1304000000000000000000000000000" type="10" id="4" limiting_length="24"/>
+    <field name="amountGBP" uuid="F1305000000000000000000000000000" type="6" id="5"/>
+    <field name="minutesPerWeek" uuid="F1306000000000000000000000000000" type="4" id="6"/>
+    <field name="isActive" uuid="F1307000000000000000000000000000" type="1" id="7"/>
+    <primary_key field_name="ID" field_uuid="F1301000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Fee plans. Amounts are snapshots onto invoices, not live joins.</comment>
+    </table_extra>
+  </table>
+  <table name="Enrolments" uuid="A0014000000000000000000000000000" id="14">
+    <field name="ID" uuid="F1401000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="enrolmentCode" uuid="F1402000000000000000000000000000" type="10" id="2" limiting_length="20" unique="true" not_null="true"/>
+    <field name="studentID" uuid="F1403000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="subjectID" uuid="F1404000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="teacherID" uuid="F1405000000000000000000000000000" type="4" id="5" not_null="true"/>
+    <field name="locationID" uuid="F1406000000000000000000000000000" type="4" id="6" not_null="true"/>
+    <field name="tuitionPlanID" uuid="F1407000000000000000000000000000" type="4" id="7"/>
+    <field name="levelName" uuid="F1408000000000000000000000000000" type="10" id="8" limiting_length="40"/>
+    <field name="status" uuid="F1409000000000000000000000000000" type="10" id="9" limiting_length="24"/>
+    <field name="startDate" uuid="F1410000000000000000000000000000" type="8" id="10"/>
+    <field name="endDate" uuid="F1411000000000000000000000000000" type="8" id="11"/>
+    <field name="weeklyMinutes" uuid="F1412000000000000000000000000000" type="4" id="12"/>
+    <primary_key field_name="ID" field_uuid="F1401000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">A pupil's subject placement with a principal teacher.</comment>
+    </table_extra>
+  </table>
+  <table name="Ensembles" uuid="A0015000000000000000000000000000" id="15">
+    <field name="ID" uuid="F1501000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="ensembleCode" uuid="F1502000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="ensembleName" uuid="F1503000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="subjectID" uuid="F1504000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="directorID" uuid="F1505000000000000000000000000000" type="4" id="5" not_null="true"/>
+    <field name="locationID" uuid="F1506000000000000000000000000000" type="4" id="6" not_null="true"/>
+    <field name="roomID" uuid="F1507000000000000000000000000000" type="4" id="7"/>
+    <field name="capacity" uuid="F1508000000000000000000000000000" type="4" id="8"/>
+    <field name="levelName" uuid="F1509000000000000000000000000000" type="10" id="9" limiting_length="40"/>
+    <field name="status" uuid="F1510000000000000000000000000000" type="10" id="10" limiting_length="24"/>
+    <primary_key field_name="ID" field_uuid="F1501000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Group classes with a hard capacity.</comment>
+    </table_extra>
+  </table>
+  <table name="EnsembleMembers" uuid="A0016000000000000000000000000000" id="16">
+    <field name="ID" uuid="F1601000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="ensembleID" uuid="F1602000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="studentID" uuid="F1603000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="joinedOn" uuid="F1604000000000000000000000000000" type="8" id="4"/>
+    <field name="status" uuid="F1605000000000000000000000000000" type="10" id="5" limiting_length="24"/>
+    <primary_key field_name="ID" field_uuid="F1601000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Pupils holding a seat in an ensemble.</comment>
+    </table_extra>
+  </table>
+  <table name="Series" uuid="A0017000000000000000000000000000" id="17">
+    <field name="ID" uuid="F1701000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="seriesCode" uuid="F1702000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="seriesKind" uuid="F1703000000000000000000000000000" type="10" id="3" limiting_length="16"/>
+    <field name="subjectID" uuid="F1704000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="teacherID" uuid="F1705000000000000000000000000000" type="4" id="5" not_null="true"/>
+    <field name="roomID" uuid="F1706000000000000000000000000000" type="4" id="6" not_null="true"/>
+    <field name="locationID" uuid="F1707000000000000000000000000000" type="4" id="7" not_null="true"/>
+    <field name="termID" uuid="F1708000000000000000000000000000" type="4" id="8" not_null="true"/>
+    <field name="ensembleID" uuid="F1709000000000000000000000000000" type="4" id="9"/>
+    <field name="studentID" uuid="F1710000000000000000000000000000" type="4" id="10"/>
+    <field name="weekdayNum" uuid="F1711000000000000000000000000000" type="4" id="11"/>
+    <field name="startMin" uuid="F1712000000000000000000000000000" type="4" id="12"/>
+    <field name="endMin" uuid="F1713000000000000000000000000000" type="4" id="13"/>
+    <field name="status" uuid="F1714000000000000000000000000000" type="10" id="14" limiting_length="24"/>
+    <field name="publishedAtISO" uuid="F1715000000000000000000000000000" type="10" id="15" limiting_length="32"/>
+    <primary_key field_name="ID" field_uuid="F1701000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Published recurring timetable rules. studentID 0 means ensemble.</comment>
+    </table_extra>
+  </table>
+  <table name="Sessions" uuid="A0018000000000000000000000000000" id="18">
+    <field name="ID" uuid="F1801000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="sessionCode" uuid="F1802000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="seriesID" uuid="F1803000000000000000000000000000" type="4" id="3"/>
+    <field name="sessionDate" uuid="F1804000000000000000000000000000" type="8" id="4"/>
+    <field name="startMin" uuid="F1805000000000000000000000000000" type="4" id="5"/>
+    <field name="endMin" uuid="F1806000000000000000000000000000" type="4" id="6"/>
+    <field name="subjectID" uuid="F1807000000000000000000000000000" type="4" id="7" not_null="true"/>
+    <field name="teacherID" uuid="F1808000000000000000000000000000" type="4" id="8" not_null="true"/>
+    <field name="originalTeacherID" uuid="F1809000000000000000000000000000" type="4" id="9"/>
+    <field name="roomID" uuid="F1810000000000000000000000000000" type="4" id="10" not_null="true"/>
+    <field name="locationID" uuid="F1811000000000000000000000000000" type="4" id="11" not_null="true"/>
+    <field name="ensembleID" uuid="F1812000000000000000000000000000" type="4" id="12"/>
+    <field name="status" uuid="F1813000000000000000000000000000" type="10" id="13" limiting_length="24" not_null="true"/>
+    <field name="capacity" uuid="F1814000000000000000000000000000" type="4" id="14"/>
+    <field name="cancellationReason" uuid="F1815000000000000000000000000000" type="10" id="15" limiting_length="80"/>
+    <field name="resolutionKind" uuid="F1816000000000000000000000000000" type="10" id="16" limiting_length="24"/>
+    <field name="resolvedFromID" uuid="F1817000000000000000000000000000" type="4" id="17"/>
+    <field name="idempotencyKey" uuid="F1818000000000000000000000000000" type="10" id="18" limiting_length="64"/>
+    <field name="publishedAtISO" uuid="F1819000000000000000000000000000" type="10" id="19" limiting_length="32"/>
+    <field name="notes" uuid="F1820000000000000000000000000000" type="14" id="20"/>
+    <primary_key field_name="ID" field_uuid="F1801000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">One occurrence. Confirmed sessions occupy teacher, pupil, and room.</comment>
+    </table_extra>
+  </table>
+  <table name="SessionStudents" uuid="A0019000000000000000000000000000" id="19">
+    <field name="ID" uuid="F1901000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="sessionID" uuid="F1902000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="studentID" uuid="F1903000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="enrolmentID" uuid="F1904000000000000000000000000000" type="4" id="4"/>
+    <field name="seatStatus" uuid="F1905000000000000000000000000000" type="10" id="5" limiting_length="24"/>
+    <primary_key field_name="ID" field_uuid="F1901000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Pupils expected in a session. The overlap unit for pupils.</comment>
+    </table_extra>
+  </table>
+  <table name="AttendanceRecords" uuid="A0020000000000000000000000000000" id="20">
+    <field name="ID" uuid="F2001000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="sessionID" uuid="F2002000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="studentID" uuid="F2003000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="markCode" uuid="F2004000000000000000000000000000" type="10" id="4" limiting_length="24" not_null="true"/>
+    <field name="minutesLate" uuid="F2005000000000000000000000000000" type="4" id="5"/>
+    <field name="cancellationReason" uuid="F2006000000000000000000000000000" type="10" id="6" limiting_length="80"/>
+    <field name="makeupEligible" uuid="F2007000000000000000000000000000" type="1" id="7"/>
+    <field name="noteText" uuid="F2008000000000000000000000000000" type="14" id="8"/>
+    <field name="recordedBy" uuid="F2009000000000000000000000000000" type="10" id="9" limiting_length="80"/>
+    <field name="recordedAtISO" uuid="F2010000000000000000000000000000" type="10" id="10" limiting_length="32"/>
+    <field name="correctsID" uuid="F2011000000000000000000000000000" type="4" id="11"/>
+    <field name="isCorrection" uuid="F2012000000000000000000000000000" type="1" id="12"/>
+    <primary_key field_name="ID" field_uuid="F2001000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Append-only register. Corrections point at the prior row.</comment>
+    </table_extra>
+  </table>
+  <table name="MakeupCredits" uuid="A0021000000000000000000000000000" id="21">
+    <field name="ID" uuid="F2101000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="creditCode" uuid="F2102000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="studentID" uuid="F2103000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="sourceSessionID" uuid="F2104000000000000000000000000000" type="4" id="4"/>
+    <field name="policyCode" uuid="F2105000000000000000000000000000" type="10" id="5" limiting_length="24"/>
+    <field name="status" uuid="F2106000000000000000000000000000" type="10" id="6" limiting_length="16" not_null="true"/>
+    <field name="issuedAtISO" uuid="F2107000000000000000000000000000" type="10" id="7" limiting_length="32"/>
+    <field name="expiresOn" uuid="F2108000000000000000000000000000" type="8" id="8"/>
+    <field name="consumedSessionID" uuid="F2109000000000000000000000000000" type="4" id="9"/>
+    <field name="consumedAtISO" uuid="F2110000000000000000000000000000" type="10" id="10" limiting_length="32"/>
+    <field name="idempotencyKey" uuid="F2111000000000000000000000000000" type="10" id="11" limiting_length="64"/>
+    <primary_key field_name="ID" field_uuid="F2101000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Single-use credits issued only under policy.</comment>
+    </table_extra>
+  </table>
+  <table name="LearningGoals" uuid="A0022000000000000000000000000000" id="22">
+    <field name="ID" uuid="F2201000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="studentID" uuid="F2202000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="subjectID" uuid="F2203000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="goalText" uuid="F2204000000000000000000000000000" type="14" id="4"/>
+    <field name="targetDate" uuid="F2205000000000000000000000000000" type="8" id="5"/>
+    <field name="status" uuid="F2206000000000000000000000000000" type="10" id="6" limiting_length="24"/>
+    <field name="createdAtISO" uuid="F2207000000000000000000000000000" type="10" id="7" limiting_length="32"/>
+    <primary_key field_name="ID" field_uuid="F2201000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Dated learning goals on a pupil profile.</comment>
+    </table_extra>
+  </table>
+  <table name="ProgressNotes" uuid="A0023000000000000000000000000000" id="23">
+    <field name="ID" uuid="F2301000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="studentID" uuid="F2302000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="teacherID" uuid="F2303000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="sessionID" uuid="F2304000000000000000000000000000" type="4" id="4"/>
+    <field name="goalID" uuid="F2305000000000000000000000000000" type="4" id="5"/>
+    <field name="observedOn" uuid="F2306000000000000000000000000000" type="8" id="6"/>
+    <field name="milestoneCode" uuid="F2307000000000000000000000000000" type="10" id="7" limiting_length="24"/>
+    <field name="observationText" uuid="F2308000000000000000000000000000" type="14" id="8"/>
+    <field name="scoreValue" uuid="F2309000000000000000000000000000" type="4" id="9"/>
+    <primary_key field_name="ID" field_uuid="F2301000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Assessment observations. Historical; never overwritten.</comment>
+    </table_extra>
+  </table>
+  <table name="Invoices" uuid="A0024000000000000000000000000000" id="24">
+    <field name="ID" uuid="F2401000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="invoiceNumber" uuid="F2402000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="studentID" uuid="F2403000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="planID" uuid="F2404000000000000000000000000000" type="4" id="4"/>
+    <field name="issueDate" uuid="F2405000000000000000000000000000" type="8" id="5"/>
+    <field name="dueDate" uuid="F2406000000000000000000000000000" type="8" id="6"/>
+    <field name="status" uuid="F2407000000000000000000000000000" type="10" id="7" limiting_length="24"/>
+    <field name="subtotalGBP" uuid="F2408000000000000000000000000000" type="6" id="8"/>
+    <field name="totalGBP" uuid="F2409000000000000000000000000000" type="6" id="9"/>
+    <field name="balanceGBP" uuid="F2410000000000000000000000000000" type="6" id="10"/>
+    <field name="idempotencyKey" uuid="F2411000000000000000000000000000" type="10" id="11" limiting_length="64"/>
+    <primary_key field_name="ID" field_uuid="F2401000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Tuition invoices. Totals are snapshots at issue.</comment>
+    </table_extra>
+  </table>
+  <table name="InvoiceLines" uuid="A0025000000000000000000000000000" id="25">
+    <field name="ID" uuid="F2501000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="invoiceID" uuid="F2502000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="descriptionText" uuid="F2503000000000000000000000000000" type="10" id="3" limiting_length="160"/>
+    <field name="quantity" uuid="F2504000000000000000000000000000" type="6" id="4"/>
+    <field name="unitGBP" uuid="F2505000000000000000000000000000" type="6" id="5"/>
+    <field name="lineGBP" uuid="F2506000000000000000000000000000" type="6" id="6"/>
+    <primary_key field_name="ID" field_uuid="F2501000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Invoice lines. Corrections do not delete issued lines.</comment>
+    </table_extra>
+  </table>
+  <table name="Payments" uuid="A0026000000000000000000000000000" id="26">
+    <field name="ID" uuid="F2601000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="paymentCode" uuid="F2602000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="invoiceID" uuid="F2603000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="paidOn" uuid="F2604000000000000000000000000000" type="8" id="4"/>
+    <field name="amountGBP" uuid="F2605000000000000000000000000000" type="6" id="5"/>
+    <field name="methodName" uuid="F2606000000000000000000000000000" type="10" id="6" limiting_length="24"/>
+    <field name="referenceText" uuid="F2607000000000000000000000000000" type="10" id="7" limiting_length="80"/>
+    <field name="idempotencyKey" uuid="F2608000000000000000000000000000" type="10" id="8" limiting_length="64"/>
+    <primary_key field_name="ID" field_uuid="F2601000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Receipts applied to an invoice.</comment>
+    </table_extra>
+  </table>
+  <table name="LedgerEntries" uuid="A0027000000000000000000000000000" id="27">
+    <field name="ID" uuid="F2701000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="entryCode" uuid="F2702000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="invoiceID" uuid="F2703000000000000000000000000000" type="4" id="3"/>
+    <field name="paymentID" uuid="F2704000000000000000000000000000" type="4" id="4"/>
+    <field name="studentID" uuid="F2705000000000000000000000000000" type="4" id="5"/>
+    <field name="entryKind" uuid="F2706000000000000000000000000000" type="10" id="6" limiting_length="24"/>
+    <field name="amountGBP" uuid="F2707000000000000000000000000000" type="6" id="7"/>
+    <field name="narrative" uuid="F2708000000000000000000000000000" type="14" id="8"/>
+    <field name="actorName" uuid="F2709000000000000000000000000000" type="10" id="9" limiting_length="80"/>
+    <field name="createdAtISO" uuid="F2710000000000000000000000000000" type="10" id="10" limiting_length="32"/>
+    <field name="priorStatus" uuid="F2711000000000000000000000000000" type="10" id="11" limiting_length="24"/>
+    <field name="newStatus" uuid="F2712000000000000000000000000000" type="10" id="12" limiting_length="24"/>
+    <primary_key field_name="ID" field_uuid="F2701000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Append-only financial audit.</comment>
+    </table_extra>
+  </table>
+  <table name="Instruments" uuid="A0028000000000000000000000000000" id="28">
+    <field name="ID" uuid="F2801000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="instrumentCode" uuid="F2802000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="instrumentName" uuid="F2803000000000000000000000000000" type="10" id="3" limiting_length="80" not_null="true"/>
+    <field name="familyName" uuid="F2804000000000000000000000000000" type="10" id="4" limiting_length="40"/>
+    <field name="serialNumber" uuid="F2805000000000000000000000000000" type="10" id="5" limiting_length="40"/>
+    <field name="conditionCode" uuid="F2806000000000000000000000000000" type="10" id="6" limiting_length="24"/>
+    <field name="status" uuid="F2807000000000000000000000000000" type="10" id="7" limiting_length="24" not_null="true"/>
+    <field name="locationID" uuid="F2808000000000000000000000000000" type="4" id="8" not_null="true"/>
+    <field name="replacementValueGBP" uuid="F2809000000000000000000000000000" type="6" id="9"/>
+    <primary_key field_name="ID" field_uuid="F2801000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Academy inventory. Status gates loans.</comment>
+    </table_extra>
+  </table>
+  <table name="Loans" uuid="A0029000000000000000000000000000" id="29">
+    <field name="ID" uuid="F2901000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="loanCode" uuid="F2902000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="instrumentID" uuid="F2903000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="studentID" uuid="F2904000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="issuedOn" uuid="F2905000000000000000000000000000" type="8" id="5"/>
+    <field name="dueOn" uuid="F2906000000000000000000000000000" type="8" id="6"/>
+    <field name="returnedOn" uuid="F2907000000000000000000000000000" type="8" id="7"/>
+    <field name="issueCondition" uuid="F2908000000000000000000000000000" type="10" id="8" limiting_length="24"/>
+    <field name="returnCondition" uuid="F2909000000000000000000000000000" type="10" id="9" limiting_length="24"/>
+    <field name="status" uuid="F2910000000000000000000000000000" type="10" id="10" limiting_length="24"/>
+    <field name="idempotencyKey" uuid="F2911000000000000000000000000000" type="10" id="11" limiting_length="64"/>
+    <primary_key field_name="ID" field_uuid="F2901000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Instrument loans with issue and return inspections.</comment>
+    </table_extra>
+  </table>
+  <table name="IssuedDocuments" uuid="A0030000000000000000000000000000" id="30">
+    <field name="ID" uuid="F3001000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="docNumber" uuid="F3002000000000000000000000000000" type="10" id="2" limiting_length="32" unique="true" not_null="true"/>
+    <field name="docKind" uuid="F3003000000000000000000000000000" type="10" id="3" limiting_length="32"/>
+    <field name="docVersion" uuid="F3004000000000000000000000000000" type="4" id="4"/>
+    <field name="issuedAtISO" uuid="F3005000000000000000000000000000" type="10" id="5" limiting_length="32"/>
+    <field name="issuedBy" uuid="F3006000000000000000000000000000" type="10" id="6" limiting_length="80"/>
+    <field name="subjectCode" uuid="F3007000000000000000000000000000" type="10" id="7" limiting_length="40"/>
+    <field name="pdfFileName" uuid="F3008000000000000000000000000000" type="10" id="8" limiting_length="160"/>
+    <field name="snapshotData" uuid="F3009000000000000000000000000000" type="21" id="9"/>
+    <primary_key field_name="ID" field_uuid="F3001000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Numbered document issues and reprint snapshots.</comment>
+    </table_extra>
+  </table>
+  <table name="ApiSnapshots" uuid="A0031000000000000000000000000000" id="31">
+    <field name="ID" uuid="F3101000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="providerName" uuid="F3102000000000000000000000000000" type="10" id="2" limiting_length="40"/>
+    <field name="cacheKey" uuid="F3103000000000000000000000000000" type="10" id="3" limiting_length="80"/>
+    <field name="sourceUrl" uuid="F3104000000000000000000000000000" type="10" id="4" limiting_length="240"/>
+    <field name="retrievedAtISO" uuid="F3105000000000000000000000000000" type="10" id="5" limiting_length="32"/>
+    <field name="httpStatus" uuid="F3106000000000000000000000000000" type="4" id="6"/>
+    <field name="payloadText" uuid="F3107000000000000000000000000000" type="14" id="7"/>
+    <field name="validFlag" uuid="F3108000000000000000000000000000" type="1" id="8"/>
+    <primary_key field_name="ID" field_uuid="F3101000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">External API cache with provenance. Never required for integrity.</comment>
+    </table_extra>
+  </table>
+  <table name="Policies" uuid="A0032000000000000000000000000000" id="32">
+    <field name="ID" uuid="F3201000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="policyCode" uuid="F3202000000000000000000000000000" type="10" id="2" limiting_length="24" unique="true" not_null="true"/>
+    <field name="noticeHours" uuid="F3203000000000000000000000000000" type="4" id="3"/>
+    <field name="teacherCancelMakesCredit" uuid="F3204000000000000000000000000000" type="1" id="4"/>
+    <field name="studentLateCancelMakesCredit" uuid="F3205000000000000000000000000000" type="1" id="5"/>
+    <field name="noShowMakesCredit" uuid="F3206000000000000000000000000000" type="1" id="6"/>
+    <field name="creditValidDays" uuid="F3207000000000000000000000000000" type="4" id="7"/>
+    <field name="isActive" uuid="F3208000000000000000000000000000" type="1" id="8"/>
+    <primary_key field_name="ID" field_uuid="F3201000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Cancellation policy. Credits are created only from this row.</comment>
+    </table_extra>
+  </table>
+  <table name="EquipmentItems" uuid="A0033000000000000000000000000000" id="33">
+    <field name="ID" uuid="F3301000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="equipmentCode" uuid="F3302000000000000000000000000000" type="10" id="2" limiting_length="16" unique="true" not_null="true"/>
+    <field name="equipmentName" uuid="F3303000000000000000000000000000" type="10" id="3" limiting_length="80"/>
+    <field name="roomID" uuid="F3304000000000000000000000000000" type="4" id="4" not_null="true"/>
+    <field name="status" uuid="F3305000000000000000000000000000" type="10" id="5" limiting_length="24"/>
+    <field name="quantity" uuid="F3306000000000000000000000000000" type="4" id="6"/>
+    <primary_key field_name="ID" field_uuid="F3301000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Room equipment that a session may reserve.</comment>
+    </table_extra>
+  </table>
+  <table name="SessionEquipment" uuid="A0034000000000000000000000000000" id="34">
+    <field name="ID" uuid="F3401000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="sessionID" uuid="F3402000000000000000000000000000" type="4" id="2" not_null="true"/>
+    <field name="equipmentID" uuid="F3403000000000000000000000000000" type="4" id="3" not_null="true"/>
+    <field name="quantity" uuid="F3404000000000000000000000000000" type="4" id="4"/>
+    <primary_key field_name="ID" field_uuid="F3401000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Equipment reserved by a confirmed session.</comment>
+    </table_extra>
+  </table>
+  <table name="AuditTrail" uuid="A0035000000000000000000000000000" id="35">
+    <field name="ID" uuid="F3501000000000000000000000000000" type="4" id="1" unique="true" autosequence="true" not_null="true"/>
+    <field name="areaName" uuid="F3502000000000000000000000000000" type="10" id="2" limiting_length="24"/>
+    <field name="recordCode" uuid="F3503000000000000000000000000000" type="10" id="3" limiting_length="40"/>
+    <field name="actionName" uuid="F3504000000000000000000000000000" type="10" id="4" limiting_length="40"/>
+    <field name="actorName" uuid="F3505000000000000000000000000000" type="10" id="5" limiting_length="80"/>
+    <field name="beforeText" uuid="F3506000000000000000000000000000" type="14" id="6"/>
+    <field name="afterText" uuid="F3507000000000000000000000000000" type="14" id="7"/>
+    <field name="createdAtISO" uuid="F3508000000000000000000000000000" type="10" id="8" limiting_length="32"/>
+    <primary_key field_name="ID" field_uuid="F3501000000000000000000000000000"/>
+    <table_extra>
+      <comment format="text">Attendance and operational corrections. Append-only.</comment>
+    </table_extra>
+  </table>
+  <relation name_Nto1="studentLocation" name_1toN="studentsAtLocation" uuid="D0001000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0208000000000000000000000000000" name="locationID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="linkStudent" name_1toN="guardianLinks" uuid="D0002000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0402000000000000000000000000000" name="studentID"><table_ref uuid="A0004000000000000000000000000000" name="StudentGuardians"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="linkGuardian" name_1toN="studentLinks" uuid="D0003000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0403000000000000000000000000000" name="guardianID"><table_ref uuid="A0004000000000000000000000000000" name="StudentGuardians"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0301000000000000000000000000000" name="ID"><table_ref uuid="A0003000000000000000000000000000" name="Guardians"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="teacherHome" name_1toN="teachersAtHome" uuid="D0004000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0507000000000000000000000000000" name="homeLocationID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="qualificationTeacher" name_1toN="teacherQualifications" uuid="D0005000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0702000000000000000000000000000" name="teacherID"><table_ref uuid="A0007000000000000000000000000000" name="TeacherSubjects"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="qualificationSubject" name_1toN="subjectTeachers" uuid="D0006000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0703000000000000000000000000000" name="subjectID"><table_ref uuid="A0007000000000000000000000000000" name="TeacherSubjects"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="availabilityTeacher" name_1toN="teacherAvailability" uuid="D0007000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0802000000000000000000000000000" name="teacherID"><table_ref uuid="A0008000000000000000000000000000" name="AvailabilityWindows"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="leaveTeacher" name_1toN="teacherLeaves" uuid="D0008000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F0902000000000000000000000000000" name="teacherID"><table_ref uuid="A0009000000000000000000000000000" name="TeacherLeaves"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="roomLocation" name_1toN="locationRooms" uuid="D0009000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1004000000000000000000000000000" name="locationID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="enrolmentStudent" name_1toN="studentEnrolments" uuid="D0010000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1403000000000000000000000000000" name="studentID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="enrolmentSubject" name_1toN="subjectEnrolments" uuid="D0011000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1404000000000000000000000000000" name="subjectID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="enrolmentTeacher" name_1toN="teacherEnrolments" uuid="D0012000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1405000000000000000000000000000" name="teacherID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="enrolmentLocation" name_1toN="locationEnrolments" uuid="D0013000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1406000000000000000000000000000" name="locationID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="ensembleSubject" name_1toN="subjectEnsembles" uuid="D0014000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1504000000000000000000000000000" name="subjectID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="ensembleDirector" name_1toN="directedEnsembles" uuid="D0015000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1505000000000000000000000000000" name="directorID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="ensembleLocation" name_1toN="locationEnsembles" uuid="D0016000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1506000000000000000000000000000" name="locationID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="memberEnsemble" name_1toN="ensembleMembers" uuid="D0017000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1602000000000000000000000000000" name="ensembleID"><table_ref uuid="A0016000000000000000000000000000" name="EnsembleMembers"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1501000000000000000000000000000" name="ID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="memberStudent" name_1toN="studentEnsembleSeats" uuid="D0018000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1603000000000000000000000000000" name="studentID"><table_ref uuid="A0016000000000000000000000000000" name="EnsembleMembers"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seriesSubject" name_1toN="subjectSeries" uuid="D0019000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1704000000000000000000000000000" name="subjectID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seriesTeacher" name_1toN="teacherSeries" uuid="D0020000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1705000000000000000000000000000" name="teacherID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seriesRoom" name_1toN="roomSeries" uuid="D0021000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1706000000000000000000000000000" name="roomID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1001000000000000000000000000000" name="ID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seriesLocation" name_1toN="locationSeries" uuid="D0022000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1707000000000000000000000000000" name="locationID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seriesTerm" name_1toN="termSeries" uuid="D0023000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1708000000000000000000000000000" name="termID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1101000000000000000000000000000" name="ID"><table_ref uuid="A0011000000000000000000000000000" name="Terms"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="sessionSubject" name_1toN="subjectSessions" uuid="D0024000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1807000000000000000000000000000" name="subjectID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="sessionTeacher" name_1toN="teacherSessions" uuid="D0025000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1808000000000000000000000000000" name="teacherID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="sessionRoom" name_1toN="roomSessions" uuid="D0026000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1810000000000000000000000000000" name="roomID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1001000000000000000000000000000" name="ID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="sessionLocation" name_1toN="locationSessions" uuid="D0027000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1811000000000000000000000000000" name="locationID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seatSession" name_1toN="sessionSeats" uuid="D0028000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1902000000000000000000000000000" name="sessionID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1801000000000000000000000000000" name="ID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="seatStudent" name_1toN="studentSessionSeats" uuid="D0029000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F1903000000000000000000000000000" name="studentID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="attendanceSession" name_1toN="sessionAttendance" uuid="D0030000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2002000000000000000000000000000" name="sessionID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1801000000000000000000000000000" name="ID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="attendanceStudent" name_1toN="studentAttendance" uuid="D0031000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2003000000000000000000000000000" name="studentID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="creditStudent" name_1toN="studentCredits" uuid="D0032000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2103000000000000000000000000000" name="studentID"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="goalStudent" name_1toN="studentGoals" uuid="D0033000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2202000000000000000000000000000" name="studentID"><table_ref uuid="A0022000000000000000000000000000" name="LearningGoals"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="goalSubject" name_1toN="subjectGoals" uuid="D0034000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2203000000000000000000000000000" name="subjectID"><table_ref uuid="A0022000000000000000000000000000" name="LearningGoals"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="noteStudent" name_1toN="studentNotes" uuid="D0035000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2302000000000000000000000000000" name="studentID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="noteTeacher" name_1toN="teacherNotes" uuid="D0036000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2303000000000000000000000000000" name="teacherID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="invoiceStudent" name_1toN="studentInvoices" uuid="D0037000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2403000000000000000000000000000" name="studentID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="lineInvoice" name_1toN="invoiceLines" uuid="D0038000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2502000000000000000000000000000" name="invoiceID"><table_ref uuid="A0025000000000000000000000000000" name="InvoiceLines"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F2401000000000000000000000000000" name="ID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="paymentInvoice" name_1toN="invoicePayments" uuid="D0039000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2603000000000000000000000000000" name="invoiceID"><table_ref uuid="A0026000000000000000000000000000" name="Payments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F2401000000000000000000000000000" name="ID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="ledgerStudent" name_1toN="studentLedger" uuid="D0040000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2705000000000000000000000000000" name="studentID"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="instrumentLocation" name_1toN="locationInstruments" uuid="D0041000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2808000000000000000000000000000" name="locationID"><table_ref uuid="A0028000000000000000000000000000" name="Instruments"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="loanInstrument" name_1toN="instrumentLoans" uuid="D0042000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2903000000000000000000000000000" name="instrumentID"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F2801000000000000000000000000000" name="ID"><table_ref uuid="A0028000000000000000000000000000" name="Instruments"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="loanStudent" name_1toN="studentLoans" uuid="D0043000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F2904000000000000000000000000000" name="studentID"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="equipmentRoom" name_1toN="roomEquipment" uuid="D0044000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F3304000000000000000000000000000" name="roomID"><table_ref uuid="A0033000000000000000000000000000" name="EquipmentItems"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1001000000000000000000000000000" name="ID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="useSession" name_1toN="sessionEquipmentUses" uuid="D0045000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F3402000000000000000000000000000" name="sessionID"><table_ref uuid="A0034000000000000000000000000000" name="SessionEquipment"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F1801000000000000000000000000000" name="ID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></related_field>
+  </relation>
+  <relation name_Nto1="useEquipment" name_1toN="equipmentSessionUses" uuid="D0046000000000000000000000000000" auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
+    <related_field kind="source"><field_ref uuid="F3403000000000000000000000000000" name="equipmentID"><table_ref uuid="A0034000000000000000000000000000" name="SessionEquipment"/></field_ref></related_field>
+    <related_field kind="destination"><field_ref uuid="F3301000000000000000000000000000" name="ID"><table_ref uuid="A0033000000000000000000000000000" name="EquipmentItems"/></field_ref></related_field>
+  </relation>
+  <index kind="regular" unique_keys="true" uuid="C0001000000000000000000000000000" type="7"><field_ref uuid="F0101000000000000000000000000000" name="ID"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0002000000000000000000000000000" type="7"><field_ref uuid="F0102000000000000000000000000000" name="locationCode"><table_ref uuid="A0001000000000000000000000000000" name="Locations"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0003000000000000000000000000000" type="7"><field_ref uuid="F0201000000000000000000000000000" name="ID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0004000000000000000000000000000" type="7"><field_ref uuid="F0202000000000000000000000000000" name="studentCode"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0005000000000000000000000000000" type="3"><field_ref uuid="F0208000000000000000000000000000" name="locationID"><table_ref uuid="A0002000000000000000000000000000" name="Students"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0006000000000000000000000000000" type="7"><field_ref uuid="F0301000000000000000000000000000" name="ID"><table_ref uuid="A0003000000000000000000000000000" name="Guardians"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0007000000000000000000000000000" type="7"><field_ref uuid="F0302000000000000000000000000000" name="guardianCode"><table_ref uuid="A0003000000000000000000000000000" name="Guardians"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0008000000000000000000000000000" type="7"><field_ref uuid="F0401000000000000000000000000000" name="ID"><table_ref uuid="A0004000000000000000000000000000" name="StudentGuardians"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0009000000000000000000000000000" type="3"><field_ref uuid="F0402000000000000000000000000000" name="studentID"><table_ref uuid="A0004000000000000000000000000000" name="StudentGuardians"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0010000000000000000000000000000" type="3"><field_ref uuid="F0403000000000000000000000000000" name="guardianID"><table_ref uuid="A0004000000000000000000000000000" name="StudentGuardians"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0011000000000000000000000000000" type="7"><field_ref uuid="F0501000000000000000000000000000" name="ID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0012000000000000000000000000000" type="7"><field_ref uuid="F0502000000000000000000000000000" name="teacherCode"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0013000000000000000000000000000" type="3"><field_ref uuid="F0507000000000000000000000000000" name="homeLocationID"><table_ref uuid="A0005000000000000000000000000000" name="Teachers"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0014000000000000000000000000000" type="7"><field_ref uuid="F0601000000000000000000000000000" name="ID"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0015000000000000000000000000000" type="7"><field_ref uuid="F0602000000000000000000000000000" name="subjectCode"><table_ref uuid="A0006000000000000000000000000000" name="Subjects"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0016000000000000000000000000000" type="7"><field_ref uuid="F0701000000000000000000000000000" name="ID"><table_ref uuid="A0007000000000000000000000000000" name="TeacherSubjects"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0017000000000000000000000000000" type="3"><field_ref uuid="F0702000000000000000000000000000" name="teacherID"><table_ref uuid="A0007000000000000000000000000000" name="TeacherSubjects"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0018000000000000000000000000000" type="3"><field_ref uuid="F0703000000000000000000000000000" name="subjectID"><table_ref uuid="A0007000000000000000000000000000" name="TeacherSubjects"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0019000000000000000000000000000" type="7"><field_ref uuid="F0801000000000000000000000000000" name="ID"><table_ref uuid="A0008000000000000000000000000000" name="AvailabilityWindows"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0020000000000000000000000000000" type="3"><field_ref uuid="F0802000000000000000000000000000" name="teacherID"><table_ref uuid="A0008000000000000000000000000000" name="AvailabilityWindows"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0021000000000000000000000000000" type="3"><field_ref uuid="F0806000000000000000000000000000" name="locationID"><table_ref uuid="A0008000000000000000000000000000" name="AvailabilityWindows"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0022000000000000000000000000000" type="7"><field_ref uuid="F0901000000000000000000000000000" name="ID"><table_ref uuid="A0009000000000000000000000000000" name="TeacherLeaves"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0023000000000000000000000000000" type="3"><field_ref uuid="F0902000000000000000000000000000" name="teacherID"><table_ref uuid="A0009000000000000000000000000000" name="TeacherLeaves"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0024000000000000000000000000000" type="7"><field_ref uuid="F1001000000000000000000000000000" name="ID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0025000000000000000000000000000" type="7"><field_ref uuid="F1002000000000000000000000000000" name="roomCode"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0026000000000000000000000000000" type="3"><field_ref uuid="F1004000000000000000000000000000" name="locationID"><table_ref uuid="A0010000000000000000000000000000" name="Rooms"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0027000000000000000000000000000" type="7"><field_ref uuid="F1101000000000000000000000000000" name="ID"><table_ref uuid="A0011000000000000000000000000000" name="Terms"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0028000000000000000000000000000" type="7"><field_ref uuid="F1102000000000000000000000000000" name="termCode"><table_ref uuid="A0011000000000000000000000000000" name="Terms"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0029000000000000000000000000000" type="7"><field_ref uuid="F1201000000000000000000000000000" name="ID"><table_ref uuid="A0012000000000000000000000000000" name="Closures"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0030000000000000000000000000000" type="7"><field_ref uuid="F1202000000000000000000000000000" name="closureCode"><table_ref uuid="A0012000000000000000000000000000" name="Closures"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0031000000000000000000000000000" type="3"><field_ref uuid="F1203000000000000000000000000000" name="locationID"><table_ref uuid="A0012000000000000000000000000000" name="Closures"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0032000000000000000000000000000" type="7"><field_ref uuid="F1301000000000000000000000000000" name="ID"><table_ref uuid="A0013000000000000000000000000000" name="TuitionPlans"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0033000000000000000000000000000" type="7"><field_ref uuid="F1302000000000000000000000000000" name="planCode"><table_ref uuid="A0013000000000000000000000000000" name="TuitionPlans"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0034000000000000000000000000000" type="7"><field_ref uuid="F1401000000000000000000000000000" name="ID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0035000000000000000000000000000" type="7"><field_ref uuid="F1402000000000000000000000000000" name="enrolmentCode"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0036000000000000000000000000000" type="3"><field_ref uuid="F1403000000000000000000000000000" name="studentID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0037000000000000000000000000000" type="3"><field_ref uuid="F1404000000000000000000000000000" name="subjectID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0038000000000000000000000000000" type="3"><field_ref uuid="F1405000000000000000000000000000" name="teacherID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0039000000000000000000000000000" type="3"><field_ref uuid="F1406000000000000000000000000000" name="locationID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0040000000000000000000000000000" type="3"><field_ref uuid="F1407000000000000000000000000000" name="tuitionPlanID"><table_ref uuid="A0014000000000000000000000000000" name="Enrolments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0041000000000000000000000000000" type="7"><field_ref uuid="F1501000000000000000000000000000" name="ID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0042000000000000000000000000000" type="7"><field_ref uuid="F1502000000000000000000000000000" name="ensembleCode"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0043000000000000000000000000000" type="3"><field_ref uuid="F1504000000000000000000000000000" name="subjectID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0044000000000000000000000000000" type="3"><field_ref uuid="F1505000000000000000000000000000" name="directorID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0045000000000000000000000000000" type="3"><field_ref uuid="F1506000000000000000000000000000" name="locationID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0046000000000000000000000000000" type="3"><field_ref uuid="F1507000000000000000000000000000" name="roomID"><table_ref uuid="A0015000000000000000000000000000" name="Ensembles"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0047000000000000000000000000000" type="7"><field_ref uuid="F1601000000000000000000000000000" name="ID"><table_ref uuid="A0016000000000000000000000000000" name="EnsembleMembers"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0048000000000000000000000000000" type="3"><field_ref uuid="F1602000000000000000000000000000" name="ensembleID"><table_ref uuid="A0016000000000000000000000000000" name="EnsembleMembers"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0049000000000000000000000000000" type="3"><field_ref uuid="F1603000000000000000000000000000" name="studentID"><table_ref uuid="A0016000000000000000000000000000" name="EnsembleMembers"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0050000000000000000000000000000" type="7"><field_ref uuid="F1701000000000000000000000000000" name="ID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0051000000000000000000000000000" type="7"><field_ref uuid="F1702000000000000000000000000000" name="seriesCode"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0052000000000000000000000000000" type="3"><field_ref uuid="F1704000000000000000000000000000" name="subjectID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0053000000000000000000000000000" type="3"><field_ref uuid="F1705000000000000000000000000000" name="teacherID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0054000000000000000000000000000" type="3"><field_ref uuid="F1706000000000000000000000000000" name="roomID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0055000000000000000000000000000" type="3"><field_ref uuid="F1707000000000000000000000000000" name="locationID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0056000000000000000000000000000" type="3"><field_ref uuid="F1708000000000000000000000000000" name="termID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0057000000000000000000000000000" type="3"><field_ref uuid="F1709000000000000000000000000000" name="ensembleID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0058000000000000000000000000000" type="3"><field_ref uuid="F1710000000000000000000000000000" name="studentID"><table_ref uuid="A0017000000000000000000000000000" name="Series"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0059000000000000000000000000000" type="7"><field_ref uuid="F1801000000000000000000000000000" name="ID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0060000000000000000000000000000" type="7"><field_ref uuid="F1802000000000000000000000000000" name="sessionCode"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0061000000000000000000000000000" type="3"><field_ref uuid="F1803000000000000000000000000000" name="seriesID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0062000000000000000000000000000" type="3"><field_ref uuid="F1807000000000000000000000000000" name="subjectID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0063000000000000000000000000000" type="3"><field_ref uuid="F1808000000000000000000000000000" name="teacherID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0064000000000000000000000000000" type="3"><field_ref uuid="F1809000000000000000000000000000" name="originalTeacherID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0065000000000000000000000000000" type="3"><field_ref uuid="F1810000000000000000000000000000" name="roomID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0066000000000000000000000000000" type="3"><field_ref uuid="F1811000000000000000000000000000" name="locationID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0067000000000000000000000000000" type="3"><field_ref uuid="F1812000000000000000000000000000" name="ensembleID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0068000000000000000000000000000" type="3"><field_ref uuid="F1817000000000000000000000000000" name="resolvedFromID"><table_ref uuid="A0018000000000000000000000000000" name="Sessions"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0069000000000000000000000000000" type="7"><field_ref uuid="F1901000000000000000000000000000" name="ID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0070000000000000000000000000000" type="3"><field_ref uuid="F1902000000000000000000000000000" name="sessionID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0071000000000000000000000000000" type="3"><field_ref uuid="F1903000000000000000000000000000" name="studentID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0072000000000000000000000000000" type="3"><field_ref uuid="F1904000000000000000000000000000" name="enrolmentID"><table_ref uuid="A0019000000000000000000000000000" name="SessionStudents"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0073000000000000000000000000000" type="7"><field_ref uuid="F2001000000000000000000000000000" name="ID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0074000000000000000000000000000" type="3"><field_ref uuid="F2002000000000000000000000000000" name="sessionID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0075000000000000000000000000000" type="3"><field_ref uuid="F2003000000000000000000000000000" name="studentID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0076000000000000000000000000000" type="3"><field_ref uuid="F2011000000000000000000000000000" name="correctsID"><table_ref uuid="A0020000000000000000000000000000" name="AttendanceRecords"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0077000000000000000000000000000" type="7"><field_ref uuid="F2101000000000000000000000000000" name="ID"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0078000000000000000000000000000" type="7"><field_ref uuid="F2102000000000000000000000000000" name="creditCode"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0079000000000000000000000000000" type="3"><field_ref uuid="F2103000000000000000000000000000" name="studentID"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0080000000000000000000000000000" type="3"><field_ref uuid="F2104000000000000000000000000000" name="sourceSessionID"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0081000000000000000000000000000" type="3"><field_ref uuid="F2109000000000000000000000000000" name="consumedSessionID"><table_ref uuid="A0021000000000000000000000000000" name="MakeupCredits"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0082000000000000000000000000000" type="7"><field_ref uuid="F2201000000000000000000000000000" name="ID"><table_ref uuid="A0022000000000000000000000000000" name="LearningGoals"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0083000000000000000000000000000" type="3"><field_ref uuid="F2202000000000000000000000000000" name="studentID"><table_ref uuid="A0022000000000000000000000000000" name="LearningGoals"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0084000000000000000000000000000" type="3"><field_ref uuid="F2203000000000000000000000000000" name="subjectID"><table_ref uuid="A0022000000000000000000000000000" name="LearningGoals"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0085000000000000000000000000000" type="7"><field_ref uuid="F2301000000000000000000000000000" name="ID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0086000000000000000000000000000" type="3"><field_ref uuid="F2302000000000000000000000000000" name="studentID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0087000000000000000000000000000" type="3"><field_ref uuid="F2303000000000000000000000000000" name="teacherID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0088000000000000000000000000000" type="3"><field_ref uuid="F2304000000000000000000000000000" name="sessionID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0089000000000000000000000000000" type="3"><field_ref uuid="F2305000000000000000000000000000" name="goalID"><table_ref uuid="A0023000000000000000000000000000" name="ProgressNotes"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0090000000000000000000000000000" type="7"><field_ref uuid="F2401000000000000000000000000000" name="ID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0091000000000000000000000000000" type="7"><field_ref uuid="F2402000000000000000000000000000" name="invoiceNumber"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0092000000000000000000000000000" type="3"><field_ref uuid="F2403000000000000000000000000000" name="studentID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0093000000000000000000000000000" type="3"><field_ref uuid="F2404000000000000000000000000000" name="planID"><table_ref uuid="A0024000000000000000000000000000" name="Invoices"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0094000000000000000000000000000" type="7"><field_ref uuid="F2501000000000000000000000000000" name="ID"><table_ref uuid="A0025000000000000000000000000000" name="InvoiceLines"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0095000000000000000000000000000" type="3"><field_ref uuid="F2502000000000000000000000000000" name="invoiceID"><table_ref uuid="A0025000000000000000000000000000" name="InvoiceLines"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0096000000000000000000000000000" type="7"><field_ref uuid="F2601000000000000000000000000000" name="ID"><table_ref uuid="A0026000000000000000000000000000" name="Payments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0097000000000000000000000000000" type="7"><field_ref uuid="F2602000000000000000000000000000" name="paymentCode"><table_ref uuid="A0026000000000000000000000000000" name="Payments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0098000000000000000000000000000" type="3"><field_ref uuid="F2603000000000000000000000000000" name="invoiceID"><table_ref uuid="A0026000000000000000000000000000" name="Payments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0099000000000000000000000000000" type="7"><field_ref uuid="F2701000000000000000000000000000" name="ID"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0100000000000000000000000000000" type="7"><field_ref uuid="F2702000000000000000000000000000" name="entryCode"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0101000000000000000000000000000" type="3"><field_ref uuid="F2703000000000000000000000000000" name="invoiceID"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0102000000000000000000000000000" type="3"><field_ref uuid="F2704000000000000000000000000000" name="paymentID"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0103000000000000000000000000000" type="3"><field_ref uuid="F2705000000000000000000000000000" name="studentID"><table_ref uuid="A0027000000000000000000000000000" name="LedgerEntries"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0104000000000000000000000000000" type="7"><field_ref uuid="F2801000000000000000000000000000" name="ID"><table_ref uuid="A0028000000000000000000000000000" name="Instruments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0105000000000000000000000000000" type="7"><field_ref uuid="F2802000000000000000000000000000" name="instrumentCode"><table_ref uuid="A0028000000000000000000000000000" name="Instruments"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0106000000000000000000000000000" type="3"><field_ref uuid="F2808000000000000000000000000000" name="locationID"><table_ref uuid="A0028000000000000000000000000000" name="Instruments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0107000000000000000000000000000" type="7"><field_ref uuid="F2901000000000000000000000000000" name="ID"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0108000000000000000000000000000" type="7"><field_ref uuid="F2902000000000000000000000000000" name="loanCode"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0109000000000000000000000000000" type="3"><field_ref uuid="F2903000000000000000000000000000" name="instrumentID"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0110000000000000000000000000000" type="3"><field_ref uuid="F2904000000000000000000000000000" name="studentID"><table_ref uuid="A0029000000000000000000000000000" name="Loans"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0111000000000000000000000000000" type="7"><field_ref uuid="F3001000000000000000000000000000" name="ID"><table_ref uuid="A0030000000000000000000000000000" name="IssuedDocuments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0112000000000000000000000000000" type="7"><field_ref uuid="F3002000000000000000000000000000" name="docNumber"><table_ref uuid="A0030000000000000000000000000000" name="IssuedDocuments"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0113000000000000000000000000000" type="7"><field_ref uuid="F3101000000000000000000000000000" name="ID"><table_ref uuid="A0031000000000000000000000000000" name="ApiSnapshots"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0114000000000000000000000000000" type="7"><field_ref uuid="F3201000000000000000000000000000" name="ID"><table_ref uuid="A0032000000000000000000000000000" name="Policies"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0115000000000000000000000000000" type="7"><field_ref uuid="F3202000000000000000000000000000" name="policyCode"><table_ref uuid="A0032000000000000000000000000000" name="Policies"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0116000000000000000000000000000" type="7"><field_ref uuid="F3301000000000000000000000000000" name="ID"><table_ref uuid="A0033000000000000000000000000000" name="EquipmentItems"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0117000000000000000000000000000" type="7"><field_ref uuid="F3302000000000000000000000000000" name="equipmentCode"><table_ref uuid="A0033000000000000000000000000000" name="EquipmentItems"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0118000000000000000000000000000" type="3"><field_ref uuid="F3304000000000000000000000000000" name="roomID"><table_ref uuid="A0033000000000000000000000000000" name="EquipmentItems"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0119000000000000000000000000000" type="7"><field_ref uuid="F3401000000000000000000000000000" name="ID"><table_ref uuid="A0034000000000000000000000000000" name="SessionEquipment"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0120000000000000000000000000000" type="3"><field_ref uuid="F3402000000000000000000000000000" name="sessionID"><table_ref uuid="A0034000000000000000000000000000" name="SessionEquipment"/></field_ref></index>
+  <index kind="regular" unique_keys="false" uuid="C0121000000000000000000000000000" type="3"><field_ref uuid="F3403000000000000000000000000000" name="equipmentID"><table_ref uuid="A0034000000000000000000000000000" name="SessionEquipment"/></field_ref></index>
+  <index kind="regular" unique_keys="true" uuid="C0122000000000000000000000000000" type="7"><field_ref uuid="F3501000000000000000000000000000" name="ID"><table_ref uuid="A0035000000000000000000000000000" name="AuditTrail"/></field_ref></index>
+  <base_extra>
+    <journal_file journal_file_enabled="true"/>
+  </base_extra>
+</base>
