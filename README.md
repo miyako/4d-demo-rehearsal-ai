@@ -75,19 +75,20 @@ See [docs/limitations.md](docs/limitations.md). Short version: one desktop file,
 <!-- TELEMETRY_START -->
 ## Telemetry
 
-This block is the implementation session only. A coordinator may append its own figures below the same markers. Do not treat a blank as zero.
+Source: local session store table `assistant_usage_events`, events at or before 2027-01-01T05:55:20Z (through the Pages publish, not this follow-up). Cloud `session_usage` was empty for these sessions and was not used. No dollar cost is recorded here; none was measured.
 
-| Item | Value |
-| --- | --- |
-| Wall-clock start | 2027-01-01 14:16 JST |
-| Wall-clock through publish | 2027-01-01 14:53 JST (commit and push; Pages deploy follows the workflow) |
-| Model | Grok 4.7 (`grok-4.7`) |
-| API calls | Unknown. `session_usage` returned no rows for session `f80987ab-9539-457d-a3e2-58b79ceb9ec8`. |
-| Input tokens | Unknown |
-| Output tokens | Unknown |
-| Cache read tokens | Unknown |
-| Cache write tokens | Unknown |
-| Model time | Unknown |
-| Acceptance suite time | 321 ms (tool4d, not model time) |
+Wall clock for the assignment: 2027-01-01 14:16–14:55 JST.
+
+| Session | Model | API calls | Input | Cache read | Cache write | Uncached input | Output | Reasoning | Model time |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Coordinator `1ef1829f-e201-431a-a561-92733bb9540c` | grok-4.7 | 18 | 1,287,086 | 1,127,040 | 0 | 160,046 | 10,124 | 6,379 | 130,195 ms (2m 10s) |
+| Builder `f80987ab-9539-457d-a3e2-58b79ceb9ec8` | grok-4.7 | 156 | 14,412,245 | 13,676,032 | 0 | 736,213 | 177,564 | 58,669 | 2,102,897 ms (35m 03s) |
+| Combined | grok-4.7 | 174 | 15,699,331 | 14,803,072 | 0 | 896,259 | 187,688 | 65,048 | 2,233,092 ms (37m 13s) |
+
+Combined total tokens (input + output): 15,887,019.
+
+Coordinator events: 2027-01-01T05:14:44Z to 2027-01-01T05:55:17Z. Builder events: 2027-01-01T05:17:50Z to 2027-01-01T05:54:33Z.
+
+Acceptance suite time, separate from model time: 321 ms (tool4d).
 
 <!-- TELEMETRY_END -->
